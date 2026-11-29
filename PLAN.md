@@ -106,28 +106,7 @@ never the grounding check or the report.
 
 ## Phases and owners
 
-| Phase | Task | Owner | Status |
-|---|---|---|---|
-| 0 | Repo skeleton, CI, venv | Claude | ✅ |
-| 0 | Gemini API key in `.env`; `ollama pull qwen2.5:7b` | Me | ⬜ |
-| 1 | Rubric + template from the Marking Framework | Claude | ✅ |
-| 1 | Review rubric, especially the `cs_focus` notes; add source URL | Me | ⬜ |
-| 1 | Fill in `weakness_plan.md` | Me | ⬜ |
-| 1 | Write 10 excerpts + `ground_truth.json` to the plan | Claude | ⬜ |
-| 1 | Read every excerpt: is each weakness present and fair? | Me | ⬜ |
-| 2 | `schemas.py`, `providers.py`, grounding test cases | Claude | ⬜ |
-| 2 | Write `grounding.py` until tests pass | Me | ⬜ |
-| 2 | Write first version of both prompts | Me | ⬜ |
-| 2 | Review prompts; `prompts.py`, `pipeline.py` | Claude | ⬜ |
-| 2 | Walk through retry logic; run one excerpt end to end | Both | ⬜ |
-| 3 | Streamlit app (both tabs, cached mode) | Claude | ⬜ |
-| 3 | Click through as a marker; give feedback | Me | ⬜ |
-| 4 | `evaluate.py`, `run_eval.py` (`--save-cache`) | Claude | ⬜ |
-| 4 | Run eval; check recall by hand; write interpretation | Me | ⬜ |
-| 4 | Optional: one round of prompt tuning, rerun | Me | ⬜ |
-| 5 | README, CI check, secrets audit | Claude | ⬜ |
-| 5 | Write Limitations section; deploy to Streamlit Cloud; screenshots | Me | ⬜ |
-| 6 | Be able to explain every file without looking | Me | ⬜ |
+See `WORKPLAN.md` (private working file).
 
 ## Done when
 
