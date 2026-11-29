@@ -1,0 +1,19 @@
+# Secrets: API keys live in .env (local) or Streamlit secrets (deployed), never in git
+.env
+.streamlit/secrets.toml
+
+# Raw eval run outputs (the summary goes in reports/eval_gate.md)
+reports/runs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# OS / editor
+.DS_Store
+.vscode/
+.claude/

@@ -1,0 +1,39 @@
+# Feedback template, based on Appendix C (First Marker section) of the King's
+# College London Marking Framework. Signatures, dates and second-marker /
+# reconciliation fields are left out: this tool supports a single first
+# marker drafting feedback. Student ID is left out: no personal data.
+#
+# Appendix C asks the first marker to "Provide specific and constructive
+# feedback on the student's work, referencing the marking criteria and
+# rubrics. Be clear about strengths and areas for improvement."
+# We structure that per criterion as strength -> issue -> feed-forward.
+
+name: First-marker feedback (adapted from Marking Framework, Appendix C)
+
+header:
+  - {field: module, label: Module}
+  - {field: assessment_title, label: Assessment Title}
+  - {field: task, label: Question/Task}
+
+per_criterion:
+  - field: strength
+    label: Strength
+    guidance: One specific strength, tied to a verbatim quote from the work.
+  - field: issue
+    label: Area for improvement
+    guidance: One specific weakness, tied to a verbatim quote from the work and to the band descriptor it falls short of.
+  - field: feed_forward
+    label: Next step (feed-forward)
+    guidance: One concrete action the student can take in this or their next piece of work.
+  - field: suggested_band
+    label: Suggested band and step (AI suggestion only)
+    guidance: A band from the rubric and a step mark from the step-marking scheme. The marker decides the final mark.
+
+overall:
+  - field: mark_awarded
+    label: Mark Awarded
+    set_by: marker   # never filled by the AI
+    guidance: Step mark chosen by the marker (grade first, then step).
+  - field: comments
+    label: Comments
+    guidance: Overall summary referencing the marking criteria; clear about strengths and areas for improvement.

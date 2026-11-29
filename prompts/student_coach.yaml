@@ -1,0 +1,8 @@
+# Student Coach: feedback -> prioritised action plan + questions for supervisor.
+# Tone: encouraging, action-focused. Output JSON -> StudentPlan.
+name: student_coach
+output_schema: StudentPlan
+system: |
+  TODO
+user: |
+  TODO

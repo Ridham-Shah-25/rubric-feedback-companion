@@ -1,0 +1,129 @@
+# Sample rubric for an MSc (Level 7) Computer Science project.
+#
+# ADAPTED FROM a public source; this is NOT an official KCL Computer Science
+# project rubric. Criterion names, criterion descriptions and band descriptors
+# are copied verbatim from King's Generic Marking Criteria (Level 7). Only
+# PDF text-extraction artefacts (missing spaces, line-break hyphens) were fixed;
+# original wording, including typos, is kept.
+# The `cs_focus` notes are OUR adaptation for CS projects, as the framework
+# recommends ("the generic criteria be adapted to create rubrics for individual
+# assessments").
+
+name: Sample MSc CS Project Rubric (adapted from King's Generic Marking Criteria, Level 7)
+level: 7
+source:
+  title: King's College London Marking Framework
+  sections:
+    - "Appendix A: King's Generic Marking Criteria, Postgraduate Level 7"
+    - "Appendix B: PG Step-Marking Scheme (Credit Level 7)"
+    - "Appendix C: Marking Template"
+  url: TODO  # add the public link to the PDF
+  official_cs_rubric: false
+
+# How a marker uses step-marking (Marking Framework, section 4): decide the
+# grade first, then the step within it. The tool only ever SUGGESTS a band and
+# step; the marker decides.
+marking_scheme:
+  name: PG Step-Marking Scheme (Credit Level 7)
+  grades:
+    - {grade: Distinction, steps: [100, 95, 92, 88, 85, 82, 78, 75, 72]}
+    - {grade: Merit, steps: [68, 65, 62]}
+    - {grade: Pass, steps: [58, 55, 52]}
+    - {grade: Fail, steps: [48, 45, 42, 35, 28, 21, 14, 7, 0]}
+
+# Bands used by this tool. F (1-29) and FF (0) are omitted: a 300-500 word
+# excerpt cannot justify a mark that low, and it keeps prompts shorter.
+bands:
+  - {id: A+, grade: Distinction, range: "80-100", steps: [100, 95, 92, 88, 85, 82]}
+  - {id: A,  grade: Distinction, range: "70-79",  steps: [78, 75, 72]}
+  - {id: B,  grade: Merit,       range: "60-69",  steps: [68, 65, 62]}
+  - {id: C,  grade: Pass,        range: "50-59",  steps: [58, 55, 52]}
+  - {id: D,  grade: Fail,        range: "40-49",  steps: [48, 45, 42], label: Marginal Fail}
+  - {id: F+, grade: Fail,        range: "30-39",  steps: [35]}
+
+criteria:
+  - id: knowledge
+    name: Subject Knowledge and Understanding
+    description: "Demonstrates deep and systematic understanding of specialist areas relevant to this level of study, including:"
+    includes:
+      - "depth of knowledge of key theories, concepts, terminology, and facts relevant to the task"
+      - "shows mastery of specialist knowledge in depth"
+      - "informed by specialist reading around a topic"
+      - "demonstration of a critical approach to existing theories and approaches within the discipline, including appreciation of interrelationship with other disciplines"
+      - "may suggest new approaches and concepts where relevant"
+    cs_focus: >-
+      Background and related work: correct use of CS concepts and terminology;
+      coverage of relevant literature and existing systems; positioning the
+      project against prior work rather than just summarising it.
+    bands:
+      A+: "Authoritative, deep understanding of the key concepts, terminology and theories which form specialist areas of knowledge. Fully informed by specialist reading, critically aware of new developments in the field. Demonstrating an insightful and original critical response to existing theories, principles, practices and concepts. New concepts or approaches where relevant are insightful and original. Shows insight in recognition of the interrelationship between disciplines."
+      A: "Highly detailed knowledge and deep understanding of the key concepts, terminologies and theories which form specialist areas of knowledge. Well informed by specialist reading, aware of new developments in the field. Demonstrating an often insightful response to existing theories, principles, practices and concepts. New concepts or approaches suggested where relevant are insightful. Shows recognition of the interrelationship between disciplines."
+      B: "Detailed knowledge and deep understanding of key theories and main relevant concepts which form specialist areas of knowledge, but with some minor gaps. Informed by specialist reading, although there may be omissions. Demonstrating a critical response to existing theories, principles, practices and concepts. New concepts or approaches suggested where relevant are applicable but may lack critical appraisal. Shows some recognition of the interrelationship between disciplines."
+      C: "Knowledge and understanding of key theories, relevant concepts and terminology demonstrated in specialist areas, but may be incomplete/show some misunderstandings or focus on breadth over depth. Informed by specialist reading, but showing a generalised understanding of key theories and there may be some major works omitted. Demonstrating some critical response to existing theories, principles, practices and concepts but this may lack depth or be generalised in places. New concepts or approaches suggested where relevant may lack relevance/applicability. Shows some recognition of the interrelationship between disciplines."
+      D: "General knowledge of theories and/or concepts demonstrated but lack depth / are irrelevant to the task/ have frequent inaccuracies. Some specialist knowledge but with major omissions. May be informed by more general reading or uses some specialist works with major omissions/misunderstandings. New concepts or approaches not suggested where relevant, or lack relevance/applicability. Lack of awareness of the interrelationship between disciplines."
+      F+: "Some knowledge but limited depth. Work contains inaccuracies/misunderstandings/omissions of key theories, concepts and facts in both specialist and non-specialist knowledge. Limited use of reading to inform answers. No new concepts or approaches suggested where relevant. Minimal or no awareness of specialist knowledge and lacks awareness of interdisciplinary issues."
+
+  - id: intellectual
+    name: Intellectual Skills
+    description: "Demonstrates highly abstract conceptualization in familiar and unfamiliar contexts, critical thinking, application and scholarly practice, including"
+    includes:
+      - "critical evaluation of ideas and construction of an abstract argument, arguing for alternative approaches where relevant."
+      - "independently designs and undertakes investigations to address areas of practice/theory, selection, and evaluation of methodological approaches to generate data for transformative solutions."
+      - "evaluation and synthesis of digital and non-digital literature to inform responses within unfamiliar situations"
+      - "flexible and creative analysis of complex or contradictory data/theories/evidence."
+    cs_focus: >-
+      Aims, methodology and evaluation: clear, testable research question;
+      justified choice of method over alternatives; sound experimental design
+      (baselines, held-out test data, appropriate metrics); conclusions that
+      follow from the evidence.
+    bands:
+      A+: "Takes a highly original critical approach with convincing well-structured abstract arguments throughout. Takes a clear authoritative position on alternative approaches where relevant. Shows a very high level of autonomy in designing a focus of research enquiry, critically evaluates and selects appropriate methods/techniques, showing flexibility and creativity. Data generated is of excellent quality and interpreted to provide transformative solutions/implications. Extensive range of sources evaluated, referenced and applied to unfamiliar situations with flexibility, appropriate to the task and of excellent quality. A very high level of flexibility and creativity in analysis of complex/contradictory data/theories and/or evidence."
+      A: "Takes an original critical approach with convincing well-structured abstract arguments. Takes a clear position on alternative approaches where relevant. Shows a high level of autonomy in designing a focus of research enquiry, critically evaluates and selects appropriate methods/techniques, showing some flexibility and creativity. Data generated is of very good quality and interpreted to provide transformative solutions/implications. Comprehensive range of sources evaluated, referenced and applied to unfamiliar situations with flexibility, appropriate to the task and of very good quality. A high level of flexibility and creativity in analysis of complex/contradictory data/theories and/or evidence."
+      B: "Takes a critical approach with mostly well-structured convincing arguments but may lack confidence at the level of abstraction. Takes a clear position on alternative approaches where relevant although these vary in quality. Shows autonomy in designing a focus of research enquiry, evaluates and selects appropriate methods/techniques but may lack flexibility and creativity. Data generated is of good quality and interpreted to provide new solutions/implications. A wide range of sources evaluated, referenced and applied to unfamiliar situations with some flexibility, appropriate to the task and of good quality. Some flexibility and creativity in analysis of complex/contradictory data/theories and/or evidence but this may lack consistency."
+      C: "Some critical analysis but may be flawed in places or lack coherence due to weak structure. Often more descriptive with limited analysis or evaluation. Lacks some confidence with abstract arguments. Offers some alternative approaches where relevant although these may lack applicability. Designs a focus of research enquiry and methods selected are mostly appropriate, but requires assistance. Some evaluation of methods/techniques. Data generated is of satisfactory quality and interpreted to provide solutions/implications but lacks originality or flexibility. A range of sources applied to unfamiliar situations but there may be errors in evaluation/appropriateness to the task/referencing. Analysis of complex/contradictory data/theories and/or evidence but this may be incomplete or inaccurate in places."
+      D: "Some analysis attempted but may demonstrate flaws or points missing or be mainly descriptive. Largely unable to work with abstract concepts. Alternative approaches where relevant lack applicability or are not present. Requires significant help in designing a focus of research enquiry, selecting or evaluating methods. Methods selected are not always appropriate. Limited evaluation of methods/techniques. Data generated is of generally poor quality and interpretation provides inappropriate or basic solutions/implications. Sources are used but there may be significant errors or lack of evaluation/appropriateness to the task/referencing. Analysis of complex/contradictory data/theories and/or evidence is often incomplete or inaccurate."
+      F+: "Mainly descriptive and minimal abstract or critical evaluation. Alternative approaches where relevant are not present or significantly flawed. Unable to designing a focus of research enquiry, select or evaluate methods without help. Limited or significantly flawed evaluation of methods/techniques. Data generated is of poor quality and interpretation provides inappropriate solutions/implications. Limited and/or inappropriate literature/material and/or poorly referenced. Analysis of complex/contradictory data/theories and/or evidence is incomplete or inaccurate"
+
+  - id: practical
+    name: Practical Skills including Digital Capabilities
+    description: "Demonstrates command of a range of advanced specialized skills adapted to multiple contexts, including:"
+    includes:
+      - "mastery of discipline-specific advanced specialist skills in multiple contexts"
+      - "processing and interpretation of complex data to generate new information or insights"
+      - "works effectively with multiple teams in a variety of contexts as a leader or member, taking into account diversity, recognizes and employs the capacity of others, works with others to anticipate and resolve conflict"
+      - "mastery of discipline-specific advanced computational tools and technologies in flexible contexts"
+      - "confident application and critical appreciation of other digital literacies including usage of media tools, creation, collaboration and wellbeing."
+    cs_focus: >-
+      Design, implementation and testing: justified architecture and technology
+      choices; working, well-engineered software; testing (unit/integration/user)
+      appropriate to the claims made; correct data processing. Teamwork wording
+      applies only where the project involved collaboration; for individual
+      projects, assess the remaining elements.
+    bands:
+      A+: "Highly proficient and flexible application of advanced discipline-specific specialist skills across all relevant contexts, drawing on innovative sector practice. Processing and interpretation of complex data creatively and/or flexibly to generate new information and insights. Exemplary team working in a variety of contexts, shows respect for diversity, enabling of others and anticipates and resolves conflict with a high degree of autonomy. Highly proficient and flexible use of relevant computational tools and technologies across all relevant contexts. Exceptional digital literacy skills with critical appreciation and application."
+      A: "Highly proficient application of advanced discipline-specific specialist skills adapting to a variety of contexts, sometimes drawing on sector best practice. Processing and interpretation of complex data efficiently and flexibly generate new information and insights. Effective team working in a variety of contexts, shows respect for diversity, enabling of others and anticipates and resolves conflict. Highly proficient use of relevant computational tools and technologies adapting to a variety of contexts. Very good digital literacy skills with critical appreciation and application."
+      B: "Very effective application of most advanced discipline-specific specialist skills but not equally proficient in all contexts. Processing and interpretation of data effectively to generate new information and insights with only minor flaws. Effective team working in most contexts, shows respect for diversity, shows awareness of the capacities of others, and resolves conflict. Very good use of relevant computational tools and technologies but not equally proficient in all contexts. Good digital literacy skills with some evidence of critical appreciation and application."
+      C: "Effective application of most discipline-specific specialist skills but may be less proficient in more advanced skills and some contexts. Mostly effective processing and interpretation of data to generate new information but may lack proficiency or insights. Good contribution to teamwork in most contexts, shows respect for diversity in most situations, shows some awareness of the capacities of others and can resolve conflict in some situations. Mostly effective use of relevant computational tools and technologies but less confident in some contexts. Generally good digital literacy skills, with weakness in some areas. Some basic critical appreciation and application."
+      D: "Some application of discipline-specific specialist skills but lacks confidence in advanced skills and is only able to work in some contexts. Basic processing and interpretation of data with which may not generate new information and with some flaws. Some ability to work effectively with others but generally not able to respond to the group diversity and capabilities or resolve conflict. Some use of relevant computational tools and technologies but within a limited range of contexts. Some digital literacy skills but lacks confidence in less familiar contexts. Lacks critical appreciation and application."
+      F+: "Basic discipline-specific specialist skills. Processing and/or interpretation of data flawed and/or does not generate new information. Not always working effectively with others. Minimal use of relevant computational tools and software packages. Basic digital literacy skills and lacks critical appreciation and application"
+
+  - id: professional
+    name: Generic/Transferable Skills including Professional Competencies
+    description: "Demonstrates autonomy and responsibility through a range of enabling skills and competencies, including:"
+    includes:
+      - "effective communication in a range of multi-media formats (including structure, accuracy of grammar and awareness of audience/genre within discipline-specific outputs)"
+      - "selects and evaluates appropriate formats/genres/medium of presentation appropriate to the task where permitted"
+      - "autonomously identifies and implements improvements to performance and demonstrates accountability for own performance through reflective techniques and plans to act on feedback (including in relationship with supervisors)"
+      - "incorporates a critical ethical accountability in relation to self, others, and academic/practice community"
+    cs_focus: >-
+      Communication, reflection and ethics: clear structure and academic style;
+      honest discussion of limitations and future work; reflection on what
+      went wrong; ethical, legal and data-protection issues (e.g. personal data,
+      consent, licensing) identified and addressed.
+    bands:
+      A+: "Excellent communication of information and ideas in a chosen/given medium/genre. Excellent awareness of audience and an appropriate style maintained throughout. Excellent demonstration of insight and autonomy in evaluating own strengths, weaknesses, and impact in relation to professional, digital and practical skills. Excellent quality feedback to others based on external standards, and applies critical and technical reflection to set goals and plans for enhancement of performance/learning. Highly developed ethical accountability in relation to professional and personal codes of conduct."
+      A: "Very effective communication of information and ideas in a chosen/given medium/genre. Very good awareness of audience and an appropriate style maintained throughout. Very good demonstration of insight and autonomy in evaluating own strengths, weaknesses, and impact in relation to professional, digital and practical skills. Very good quality feedback to others based on external standards, and applies critical and technical reflection to set goals and plans for enhancement of performance/learning. Well-developed sense of ethical accountability in relation to professional and personal codes of conduct."
+      B: "Effective communication of information and ideas in a chosen/given medium/genre. Appropriate style for the intended audience. Good demonstration of insight and able to evaluate own strengths, weaknesses, and impact in relation to professional, digital and practical skills. Quality feedback to others based on external standards, and applies some critical and technical reflective techniques to set goals and plans for enhancement of performance/learning. Solid ethical accountability in relation to professional and personal codes of conduct."
+      C: "Communicates information and ideas in a given medium/genre with evident weaknesses. May not chose appropriate format/genre when given a choice. Style may be inappropriate in places. Demonstration of insight and/or ability to evaluate own strengths and weaknesses in relation to professional, digital and practical skills. Gives feedback based on external standards. Applies some reflective techniques to set goals and plans for enhancement of performance/learning but these may be more technical than critical. Developing ethical accountability in adherence to personal and professional codes of conduct."
+      D: "Communicates information and ideas in a given medium/genre but with significant weaknesses. If given a choice, genre/format is largely inappropriate. Style not always appropriate. Some evidence of ability to evaluate own strengths and weaknesses in relation to professional, digital and practical skills identified by others. Gives basic feedback based on external standards. Applies only basic technical reflection to set goals and plans for enhancement of performance/learning and /or relies on others to identify these. Developing ethical accountability in adherence to personal and professional codes of conduct although there are flaws/mistakes made."
+      F+: "Limited communication of information and ideas in a given medium/genre. Chooses inappropriate format/genre. Style inappropriate. Limited evidence of ability to evaluate own strengths and weaknesses in relation to professional, digital and practical skills identified by others. Limited evidence of ability to give feedback based on external standards. Limited reflection or setting goals and plans for enhancement of performance/learning. Does not adhere to personal of professional codes of conduct."

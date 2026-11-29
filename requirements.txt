@@ -1,0 +1,6 @@
+streamlit
+pydantic>=2
+pyyaml
+google-genai
+requests
+python-dotenv

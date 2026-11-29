@@ -1,0 +1,9 @@
+# Staff Companion: draft feedback for ONE rubric criterion.
+# Tone: precise, evidence-led. Band descriptors inserted verbatim.
+# Every claim must cite a verbatim quote from the excerpt. Output JSON -> StaffCriterionFeedback.
+name: staff_criterion
+output_schema: StaffCriterionFeedback
+system: |
+  TODO
+user: |
+  TODO
