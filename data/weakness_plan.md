@@ -33,17 +33,40 @@ Rules of thumb:
 | G2 | professional | Ethics / data protection ignored | Scrapes personal data or user study with no consent mentioned |
 | G3 | professional | Poor structure / informal style | Chatty tone, results mixed into method, no signposting |
 
+## Topic ideas
+
+Pick any, or use your own. Typical MSc CS project areas:
+
+| Area | Example topics |
+|---|---|
+| Machine learning | Phishing email classifier · Predicting hospital readmissions · Credit-card fraud detection |
+| NLP / LLMs | Sentiment analysis of product reviews · LLM chatbot for university FAQs · Summarising legal documents |
+| Web / mobile | Student timetable planner web app · Food-waste sharing app · Volunteer scheduling platform |
+| HCI | Accessibility of a mobile banking app · VR interface for museum tours · Usability of a smart-home dashboard |
+| Security | Browser extension that detects phishing pages · Password-strength meter evaluation · Anomaly detection in network logs |
+| Systems / data | Load-balancing simulation for edge servers · Caching strategy for a REST API · Data pipeline for IoT sensor readings |
+| Recommender / data mining | Book recommender for a library · Customer segmentation with clustering · Music playlist generator |
+
+Tip: also vary **which section** of the report each excerpt is from
+(introduction, literature review, methodology, implementation, evaluation,
+conclusion). Some weaknesses only show up in certain sections, e.g. I3
+(training-data leakage) in evaluation, K2 (summarising without positioning)
+in the literature review.
+
 ## Your plan
 
 | # | Topic | Weaknesses (IDs) | Notes |
 |---|---|---|---|
-| 01 | | | |
-| 02 | | | |
-| 03 | | | |
-| 04 | | | |
-| 05 | | | |
-| 06 | | | |
-| 07 | | | |
-| 08 | | | |
-| 09 | | | |
-| 10 | | (control: none) | |
+| 01 | Predicting hospital readmissions | I1, P3 | Aims + data preparation |
+| 02 | Food-waste sharing app | P1, G3 | Implementation and testing |
+| 03 | LLM chatbot for university FAQs | K1, P2 | Background + architecture |
+| 04 | AI agent for tracking job applications | P4, I4 | Evaluation + conclusion |
+| 05 | Password-strength meter evaluation | K3, I5 | Methodology + results |
+| 06 | Music playlist generator | K4, I3 | Method + evaluation |
+| 07 | Caching strategy for a REST API | P1, P4 | Evaluation (P4 = unrepresentative benchmark workload) |
+| 08 | Usability of a smart-home dashboard | K2, G1, I5 | Literature review + method + conclusion |
+| 09 | Browser extension that detects phishing pages | I2, G2 | Implementation + evaluation |
+| 10 | Credit-card fraud detection | (control: none) | Evaluation |
+
+Coverage: all 16 weaknesses used at least once; 19 planted in total.
+Rows 03, 06, 09 adjusted (2026-12-01) so every weakness is covered.

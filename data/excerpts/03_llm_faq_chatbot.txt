@@ -1,0 +1,15 @@
+2. Background
+
+Conversational agents have a long history in computer science. The most relevant prior work is Weizenbaum's ELIZA (1966), which used simple pattern matching to imitate a psychotherapist, and the ALICE chatbot (Wallace, 2009), which used a large set of hand-written AIML rules to hold open-ended conversations. Both systems showed that users are willing to engage with a machine through natural language, even when the underlying technique is very simple. A rule-based enquiry bot was also trialled at a UK college library in 2016 and answered around 60% of questions correctly.
+
+Little recent work exists on chatbots for university student support. This project therefore fills a clear gap by applying a large language model to the questions that students ask most often, such as deadlines for extenuating circumstances, how to book a room, and where to find their timetable.
+
+The chatbot uses retrieval-augmented generation (RAG). Rather than relying only on what the language model learned during training, each question is first used to search a collection of official university web pages, and the most relevant passages are inserted into the prompt. The model is instructed to answer only from those passages and to say "I don't know, please contact the Student Services Centre" when the answer is not present. This reduces the risk of the model inventing policies that do not exist.
+
+4.1 System Architecture
+
+The university's FAQ and policy pages (412 pages in total) were downloaded, split into passages of roughly 300 words with a 50-word overlap, and converted into vector embeddings. These are stored in a vector index and refreshed every night so that changes to policy pages are picked up within a day.
+
+The system is deployed as eleven microservices on a Kubernetes cluster, each with its own PostgreSQL database. Separate services handle user sessions, question logging, passage retrieval, prompt construction, calls to the language model, response formatting, feedback collection, analytics, administration, the nightly crawler and authentication. Services communicate through a message queue, and each one can be scaled independently. The expected load is around 200 questions per day, based on the number of emails the Student Services Centre currently receives.
+
+When a student asks a question, the retrieval service returns the five most similar passages. The prompt service combines these with a fixed system prompt and the student's question, and the language model service sends the prompt to the model and returns the answer together with links to the source pages, so that students can check the original policy for themselves. Students can rate each answer with a thumbs up or down, and low-rated answers are reviewed weekly by a member of staff.

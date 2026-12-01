@@ -1,0 +1,17 @@
+2. Literature Review
+
+Nielsen (1994) proposed ten usability heuristics for user interface design, including visibility of system status, match between the system and the real world, and error prevention. Okafor and Lindqvist (2019) interviewed 22 households about their smart-home devices and found that most people used only two or three features regularly. Chen et al. (2020) compared touch screens and voice control for adjusting heating and found that voice control was faster for simple tasks but slower for complex schedules. Marlow (2021) studied older adults using smart lighting and reported that small icons and unlabelled buttons were the most common source of errors. Haddad and Petrov (2022) proposed a colour scheme for energy-use displays based on traffic lights. Brennan (2023) found that users of smart-home apps often turned off notifications because they received too many.
+
+4. Method
+
+The project redesigned the dashboard of an open-source smart-home app, which shows the status of lights, heating, door locks and cameras on a single screen. The original dashboard displays every device as a small tile of equal size, with an icon and a short label. In the redesign, devices are grouped by room, the most frequently used controls are made larger, every button has a text label, and the heating tile shows the current temperature and the next scheduled change.
+
+Eye-tracking was chosen as the sole evaluation method. Sixteen participants (aged 21 to 67) completed six tasks on both the original and the redesigned dashboard, in a counterbalanced order, while a screen-based eye tracker recorded their gaze. Tasks included turning off all the lights downstairs, checking whether the front door was locked, and changing the heating schedule for the weekend. For each task we measured completion time, the number of fixations before the first click on the correct control, and whether the task was completed correctly.
+
+6. Conclusion
+
+This project redesigned the dashboard of a smart-home app to make it easier to use. Participants completed tasks 23% faster with the redesigned dashboard (mean 41 seconds compared with 53 seconds), needed fewer fixations before finding the correct control (mean 4.2 compared with 7.9), and made fewer errors (5 errors compared with 14 across all participants). The largest improvement was for the heating schedule task, where several participants could not find the schedule at all on the original dashboard.
+
+Grouping devices by room and labelling every button were the changes that made the biggest difference, which matches the problems with small icons and unlabelled buttons described in the literature.
+
+In summary, the project met all of its objectives.

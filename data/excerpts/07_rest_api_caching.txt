@@ -1,0 +1,32 @@
+5. Evaluation
+
+This chapter evaluates the caching layer added to the course-booking REST API described in Chapter 4. The API serves a university's room and course booking system and currently handles around 1.5 million requests per day across 140 endpoints, with large peaks at the start of each term when students register for modules.
+
+5.1 Caching Design (summary)
+
+The caching layer sits between the API and the PostgreSQL database and uses Redis as an in-memory store. Responses to GET requests are cached with a key built from the endpoint path, the query parameters and the user's role, so that students and staff never see each other's data. Each cached entry has a time-to-live (TTL) of 60 seconds. When a booking is created, changed or cancelled, the API deletes every cache entry that could contain that booking, using a set of "tags" stored alongside each entry.
+
+5.2 Benchmark
+
+To measure the effect of the cache, the API was benchmarked with a load of 50 requests sent from my laptop to a local copy of the API, all for the same three endpoints (list rooms, get room details and list my bookings). Each benchmark was run once with caching disabled and once with caching enabled.
+
+Results:
+
+| Configuration | Mean latency | 95th percentile |
+|---|---|---|
+| No cache | 182 ms | 240 ms |
+| With cache | 9 ms | 14 ms |
+
+With the cache enabled, mean latency fell by 95%. This shows that the caching layer will reduce latency by a similar amount for production traffic, including at the start of term.
+
+5.3 Correctness
+
+Caching introduces the risk of serving stale data, for example showing a room as free after it has been booked. The cache invalidation logic is correct in all cases and never serves stale data, because every write operation deletes the related cache entries before returning a response to the client.
+
+5.4 Memory Usage
+
+During the benchmark, Redis used 3.1 MB of memory. Redis was configured with a maximum memory of 2 GB and a least-recently-used eviction policy, so that the least useful entries are removed first if memory runs out.
+
+5.5 Discussion
+
+The results show that a relatively simple caching design can greatly improve API response times. The tag-based approach to invalidation made it easy to keep the cache consistent without having to work out exactly which keys each write affects, at the cost of sometimes deleting more entries than strictly necessary. The 60-second TTL acts as a safety net: even if an invalidation were missed, stale data would only be visible for up to a minute.

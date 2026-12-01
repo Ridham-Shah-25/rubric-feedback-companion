@@ -1,0 +1,23 @@
+3. Method
+
+The playlist generator creates playlists of songs that "sound similar" without relying on what other users listen to. This makes it useful for new users and for songs that have few listens, which is a known weakness of collaborative filtering.
+
+3.1 Audio Features
+
+Each song is described by eight audio features obtained from a public music dataset: tempo, energy, danceability, valence (how positive the song sounds), acousticness, instrumentalness, loudness and speechiness. Features were scaled to the range 0 to 1 so that features measured on large scales, such as tempo, do not dominate the distance calculations.
+
+3.2 Clustering
+
+Songs are grouped using k-means clustering. K-means is a supervised learning algorithm, so each song first had to be labelled with its genre before clustering. Genre labels were taken from the dataset's metadata, which covers 14 genres.
+
+The number of clusters was chosen using the elbow method on the within-cluster sum of squares. The curve flattens noticeably after k = 20, so 20 clusters were used. To generate a playlist, the user picks one "seed" song; the system finds its cluster and returns the 25 songs in that cluster whose features are closest to the seed, excluding songs by the same artist so that the playlist has some variety.
+
+5. Evaluation
+
+The dataset contains 1,200 user-created playlists and the 38,500 songs that appear in them. All 1,200 playlists were used to fit the clustering model, as using more data gives more stable clusters.
+
+To evaluate the clustering, we measured how often songs in the generated playlists matched the 1,200 playlists used to fit the model. For each playlist, the first song was used as the seed, and we counted how many of the 25 generated songs also appeared in the original playlist. The system achieved a 92% match rate, which is much higher than the 31% achieved by a baseline that recommends the 25 most popular songs in the seed song's genre.
+
+The generator worked best for electronic and classical music, where audio features vary a lot between sub-styles. It performed worst for pop, where songs with very different moods often have similar tempo and energy values.
+
+We also asked eight participants to rate ten generated playlists each on a scale of 1 to 5 for how well the songs fit together. The average rating was 3.9. Participants mentioned that some playlists changed mood suddenly, for example moving from a calm acoustic song to a loud rock song with a similar tempo. A future version could weight valence and acousticness more heavily to reduce these jumps.

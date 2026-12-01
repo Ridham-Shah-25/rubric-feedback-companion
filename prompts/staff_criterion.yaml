@@ -1,9 +1,11 @@
 # Staff Companion: draft feedback for ONE rubric criterion.
-# Tone: precise, evidence-led. Band descriptors inserted verbatim.
-# Every claim must cite a verbatim quote from the excerpt. Output JSON -> StaffCriterionFeedback.
+# YOU write `system` and `user`. See prompts/README.md for the placeholders and
+# the checklist. Delete the TODO lines when done.
 name: staff_criterion
 output_schema: StaffCriterionFeedback
 system: |
-  TODO
+  TODO: role, tone and rules (see checklist)
 user: |
-  TODO
+  TODO: the task. Available placeholders:
+  {criterion_id} {criterion_name} {criterion_description} {criterion_includes}
+  {cs_focus} {band_descriptors} {template_guidance} {excerpt}

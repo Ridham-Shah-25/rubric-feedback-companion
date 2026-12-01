@@ -1,0 +1,29 @@
+5. Evaluation
+
+This chapter evaluates the fraud-detection models described in Chapter 4 on the public, anonymised European credit-card dataset (284,807 transactions over two days, of which 492, or 0.17%, are fraudulent). Most features are principal components produced by the data provider to protect cardholder privacy, so the individual features cannot be interpreted directly; this limits the explanations the model can offer, as discussed in Section 5.4.
+
+5.1 Experimental Setup
+
+Because fraud patterns change over time, a random split would let the model learn from transactions that happen after the ones it is tested on. The data was therefore split by time: the first 70% of transactions for training, the next 15% for validation and the final 15% for testing. All preprocessing (scaling of the transaction amount and time) was fitted on the training set only. Hyperparameters and the decision threshold were tuned on the validation set, and the test set was used once, at the end.
+
+Accuracy is misleading for such imbalanced data: a model that predicts "not fraud" for every transaction is 99.8% accurate but catches no fraud. The main metric is therefore the area under the precision-recall curve (PR-AUC), together with precision and recall at the chosen threshold.
+
+5.2 Baselines
+
+Two baselines were used. The first always predicts the majority class. The second is a logistic regression model with class weights, which is simple, fast and commonly used in industry, so a more complex model should only be preferred if it clearly improves on it.
+
+5.3 Results
+
+| Model | PR-AUC | Precision | Recall |
+|---|---|---|---|
+| Majority class | 0.002 | n/a | 0.00 |
+| Logistic regression | 0.71 | 0.82 | 0.62 |
+| Gradient boosting | 0.79 | 0.88 | 0.70 |
+
+Gradient boosting improved PR-AUC from 0.71 to 0.79 over logistic regression. To check that this was not due to chance, the test set was resampled 1,000 times with replacement (bootstrapping); the 95% confidence interval for the difference in PR-AUC was 0.03 to 0.13, so the improvement is likely real but its size is uncertain. With only 74 fraudulent transactions in the test set, each missed fraud changes recall by more than one percentage point.
+
+5.4 Limitations
+
+The dataset covers only two days, so it cannot show whether the model stays accurate as fraud patterns change over months; a deployed system would need regular monitoring and retraining. Because the features are anonymised, the results cannot be explained in terms that fraud analysts would recognise. Finally, the threshold was chosen to balance precision and recall equally, but in practice a bank would set it based on the relative cost of a missed fraud and a blocked genuine payment.
+
+Within these limits, gradient boosting offers a modest but consistent improvement over a strong, simple baseline.

@@ -19,9 +19,9 @@ Legend: ✅ done · ⬜ to do · 👉 next up
 | Status | Owner | Task | Time | Why it's mine / notes |
 |---|---|---|---|---|
 | ✅ | Claude | Repo skeleton, CI, venv, push to GitHub (private) | — | |
-| 👉 | **Me** | Find the job **closing date** and where it was posted | 5 min | Decides whether we build at all. If < ~5 days away, apply now without the demo |
-| 👉 | **Me** | Get a free **Gemini API key** (Google AI Studio). `cp .env.example .env`, paste key | 10 min | My account |
-| 👉 | **Me** | `ollama pull qwen2.5:7b` | 5 min (download ~4.7 GB) | My machine |
+| ✅ | **Me** | Find the job **closing date** and where it was posted | 5 min | Decides whether we build at all. If < ~5 days away, apply now without the demo |
+| ✅ | **Me** | Get a free **Gemini API key** (Google AI Studio). `cp .env.example .env`, paste key | 10 min | My account |
+| ✅ | **Me** | `ollama pull qwen2.5:7b` | 5 min (download ~4.7 GB) | My machine |
 
 ## Phase 1: Data
 
@@ -30,19 +30,19 @@ Legend: ✅ done · ⬜ to do · 👉 next up
 | ✅ | Claude | `rubric_sample.yaml` from King's Marking Framework (Level 7, verbatim) | — | |
 | ✅ | Claude | `feedback_template.yaml` from Appendix C | — | |
 | ✅ | Claude | Menu of 16 weaknesses in `data/weakness_plan.md` | — | |
-| 👉 | **Me** | Review the rubric, especially the 4 `cs_focus` notes (the only wording Claude wrote). Add the PDF's public URL at `url: TODO` | 20 min | Would a CS marker agree with it? |
-| 👉 | **Me** | **Fill in `data/weakness_plan.md`**: topic + 1–3 weaknesses for each of 10 excerpts, #10 is a strong control | 45 min | **Most important decision.** The whole evaluation is measured against it |
-| ⬜ | Claude | Write the 10 excerpts + `ground_truth.json` from my plan | — | |
-| ⬜ | **Me** | Read every excerpt: is each weakness really there and fair to detect? | 40 min | If the answer key is wrong, every result is wrong |
+| ✅ | **Me** | Review the rubric, especially the 4 `cs_focus` notes (the only wording Claude wrote). Add the PDF's public URL at `url: TODO` | 20 min | Would a CS marker agree with it? |
+| ✅ | **Me** | **Fill in `data/weakness_plan.md`**: topic + 1–3 weaknesses for each of 10 excerpts, #10 is a strong control | 45 min | **Most important decision.** The whole evaluation is measured against it |
+| ✅ | Claude | Write the 10 excerpts + `ground_truth.json` from my plan (+ `tests/test_data.py`) | — | |
+| ✅ | **Me** | Read every excerpt: is each weakness really there and fair to detect? | 40 min | If the answer key is wrong, every result is wrong |
 
 ## Phase 2: Core pipeline
 
 | Status | Owner | Task | Time | Why it's mine / notes |
 |---|---|---|---|---|
-| ⬜ | Claude | `schemas.py`, `providers.py` (Gemini, Ollama, Cached) + tests | — | |
-| ⬜ | Claude | `tests/test_grounding.py`: test cases written first, as my target | — | |
-| ⬜ | **Me** | **Write `grounding.py`** (~30 lines) until the tests pass | 45 min | Best talking point: "how do you stop the AI inventing evidence?" Must be able to write it from memory |
-| ⬜ | **Me** | **Write first version of both prompts** (`staff_criterion.yaml`, `student_coach.yaml`). Claude gives a checklist of rules | 1–1.5 hrs | Will be asked "how did you handle prompts?" Honest answer must be "I wrote them" |
+| ✅ | Claude | `schemas.py`, `providers.py` (Gemini, Ollama, Cached, Recording; retry on 429/503) + tests | — | |
+| ✅ | Claude | `tests/test_grounding.py`: test cases written first, as my target | — | |
+| 👉 | **Me** | **Write `grounding.py`** (~30 lines) until the tests pass | 45 min | Best talking point: "how do you stop the AI inventing evidence?" Must be able to write it from memory |
+| 👉 | **Me** | **Write first version of both prompts** (`staff_criterion.yaml`, `student_coach.yaml`). Checklist + placeholders in `prompts/README.md` | 1–1.5 hrs | Will be asked "how did you handle prompts?" Honest answer must be "I wrote them" |
 | ⬜ | Claude | Review my prompts; write `prompts.py` and `pipeline.py` (validate → retry → grounding) | — | |
 | ⬜ | Both | Claude walks me through the retry logic; I run one excerpt end to end in the terminal | 20 min | |
 

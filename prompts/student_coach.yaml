@@ -1,8 +1,10 @@
-# Student Coach: feedback -> prioritised action plan + questions for supervisor.
-# Tone: encouraging, action-focused. Output JSON -> StudentPlan.
+# Student Coach: marker-approved feedback -> prioritised action plan.
+# YOU write `system` and `user`. See prompts/README.md for the placeholders and
+# the checklist. Delete the TODO lines when done.
 name: student_coach
 output_schema: StudentPlan
 system: |
-  TODO
+  TODO: role, tone and rules (see checklist)
 user: |
-  TODO
+  TODO: the task. Available placeholders:
+  {feedback} {criteria_list}

@@ -1,0 +1,21 @@
+6. Evaluation
+
+The goal of the evaluation was to find out whether the agent reduces the time and effort job seekers spend keeping track of their applications. The agent connects to the user's email account (with read-only permission), identifies messages related to job applications, and updates a tracking spreadsheet with the company, role, date applied, current stage and next action. It uses a language model to classify each email and extract these fields, and it asks the user to confirm any update it is less than 80% confident about.
+
+6.1 Method
+
+The agent was evaluated with three participants, all of whom were friends from my course who were applying for graduate roles at the time. Each participant gave informed consent and could withdraw at any time. They first spent one week tracking their applications manually in a spreadsheet, recording how long they spent on it each day. They then used the agent for one week and recorded the same information. At the end, each participant took part in a short semi-structured interview.
+
+6.2 Results
+
+Across the two weeks, participants received 64 application-related emails. The agent classified 57 of them correctly (89%). The seven errors were mostly automated "thank you for applying" emails from recruitment platforms that were mistaken for interview invitations.
+
+Average time spent on tracking per day fell from 11 minutes in the manual week to 7 minutes with the agent, a saving of about 4 minutes per day. However, the results varied between participants: two participants saved time (6 and 8 minutes per day), while the third spent slightly longer with the agent (2 minutes more per day) because she preferred to check every update it made.
+
+In the interviews, all three participants said the agent was easy to set up. Two said they would keep using it. The third said she did not fully trust it to read her emails and would prefer a version that only suggested changes rather than making them.
+
+7. Conclusion
+
+This project designed and built an AI agent that automatically tracks job applications by reading a user's emails and updating a spreadsheet. The agent correctly classified most application emails and reduced the average time spent on tracking.
+
+These results clearly demonstrate that the agent saves job seekers significant time and would benefit all graduates applying for jobs. The approach could also be extended to other kinds of administrative task, such as tracking university applications or rental enquiries. The agent is therefore ready to be released to the wider student population.

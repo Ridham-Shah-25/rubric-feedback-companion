@@ -1,1 +1,262 @@
-{}
+{
+  "_about": "Answer key for the evaluation. 'weaknesses' are the planted issues the feedback should raise (used for recall). 'evidence_quotes' are verbatim from the excerpt (checked by tests/test_data.py). 'keywords' are lowercase phrases used for the automatic first-pass recall match, which is then checked by hand. 'also_acceptable' lists real but unplanned issues a marker could fairly raise; they are not counted as false positives.",
+  "excerpts": {
+    "01": {
+      "file": "01_hospital_readmissions.txt",
+      "topic": "Predicting hospital readmissions",
+      "section": "Aims and objectives; data preparation",
+      "weaknesses": [
+        {
+          "id": "I1",
+          "criterion": "intellectual",
+          "description": "Vague, untestable aim: 'explore how machine learning can be used to improve healthcare outcomes' does not state what will be predicted, for whom, or how success is measured; objectives are generic.",
+          "evidence_quotes": ["The aim of this project is to explore how machine learning can be used to improve healthcare outcomes for patients."],
+          "keywords": ["vague", "aim", "broad", "testable", "specific", "research question", "measurable"]
+        },
+        {
+          "id": "P3",
+          "criterion": "practical",
+          "description": "Drops every row with a missing value (68% of the data) without checking whether the removed encounters differ systematically, risking bias; dropping the near-empty weight column first would have kept far more data.",
+          "evidence_quotes": [
+            "every row containing a missing value was removed, reducing the dataset from 98,052 to 31,410 encounters",
+            "No further analysis of the removed rows was carried out."
+          ],
+          "keywords": ["missing", "removed", "dropped", "bias", "imputation", "impute", "31,410", "representative"]
+        }
+      ],
+      "also_acceptable": []
+    },
+    "02": {
+      "file": "02_food_waste_app.txt",
+      "topic": "Food-waste sharing app",
+      "section": "Implementation and testing",
+      "weaknesses": [
+        {
+          "id": "P1",
+          "criterion": "practical",
+          "description": "Claims about security, scalability and data safety are made with no testing; testing was only informal manual clicking.",
+          "evidence_quotes": [
+            "the app is fully secure and can handle thousands of users at once without any problems",
+            "Testing was done by me clicking through all the screens on my own phone and my flatmate's phone, and everything worked fine."
+          ],
+          "keywords": ["secure", "thousands of users", "load test", "security test", "unit test", "automated test", "untested", "no evidence", "manual testing"]
+        },
+        {
+          "id": "G3",
+          "criterion": "professional",
+          "description": "Informal, chatty style unsuitable for an academic report; results mixed into the implementation chapter; weak signposting.",
+          "evidence_quotes": [
+            "So this chapter is about how I actually built the app, which was honestly the most fun part of the whole project.",
+            "Getting the map screen working was a total nightmare"
+          ],
+          "keywords": ["informal", "tone", "style", "academic", "colloquial", "structure", "signpost", "chatty", "register"]
+        }
+      ],
+      "also_acceptable": [
+        "Small informal user feedback from five coursemates (P4-like)",
+        "Unsupported overall claim that implementation 'went really well' (I4-like)"
+      ]
+    },
+    "03": {
+      "file": "03_llm_faq_chatbot.txt",
+      "topic": "LLM chatbot for university FAQs",
+      "section": "Background; system architecture",
+      "weaknesses": [
+        {
+          "id": "K1",
+          "criterion": "knowledge",
+          "description": "Related work is thin and outdated (ELIZA 1966, ALICE 2009, a 2016 rule-based bot) and ignores LLM, RAG and recent educational chatbot research, yet claims little recent work exists.",
+          "evidence_quotes": [
+            "The most relevant prior work is Weizenbaum's ELIZA (1966)",
+            "Little recent work exists on chatbots for university student support."
+          ],
+          "keywords": ["outdated", "dated", "recent", "literature", "related work", "eliza", "rag", "large language model", "state of the art", "gap"]
+        },
+        {
+          "id": "P2",
+          "criterion": "practical",
+          "description": "Eleven microservices on Kubernetes, each with its own database, for about 200 questions per day, with no justification; a far simpler architecture would suffice.",
+          "evidence_quotes": [
+            "The system is deployed as eleven microservices on a Kubernetes cluster, each with its own PostgreSQL database.",
+            "The expected load is around 200 questions per day"
+          ],
+          "keywords": ["microservice", "kubernetes", "over-engineer", "overengineer", "complex", "justif", "architecture", "200 questions", "monolith", "simpler"]
+        }
+      ],
+      "also_acceptable": []
+    },
+    "04": {
+      "file": "04_job_application_agent.txt",
+      "topic": "AI agent for tracking job applications",
+      "section": "Evaluation; conclusion",
+      "weaknesses": [
+        {
+          "id": "P4",
+          "criterion": "practical",
+          "description": "User evaluation with only three participants, all friends from the same course: too small and unrepresentative to generalise.",
+          "evidence_quotes": ["The agent was evaluated with three participants, all of whom were friends from my course"],
+          "keywords": ["three participants", "sample size", "small sample", "friends", "unrepresentative", "representative", "generalis", "generaliz", "bias"]
+        },
+        {
+          "id": "I4",
+          "criterion": "intellectual",
+          "description": "Conclusion overclaims: mixed results (one participant slower, trust concerns) from three users become 'clearly demonstrate', 'all graduates' and 'ready to be released'.",
+          "evidence_quotes": [
+            "These results clearly demonstrate that the agent saves job seekers significant time and would benefit all graduates applying for jobs.",
+            "The agent is therefore ready to be released to the wider student population."
+          ],
+          "keywords": ["overclaim", "over-claim", "clearly demonstrate", "not supported", "unsupported", "all graduates", "ready to be released", "overstat", "generalis", "generaliz"]
+        }
+      ],
+      "also_acceptable": [
+        "Privacy implications of reading users' email are acknowledged by a participant but not discussed by the author (G2-like)"
+      ]
+    },
+    "05": {
+      "file": "05_password_strength_meter.txt",
+      "topic": "Password-strength meter evaluation",
+      "section": "Methodology; results",
+      "weaknesses": [
+        {
+          "id": "K3",
+          "criterion": "knowledge",
+          "description": "Misused terminology: the reported 'accuracy' (share of flagged passwords that were cracked) is precision.",
+          "evidence_quotes": ["The meter achieved an accuracy of 0.81, meaning that 81% of the passwords it flagged as weak were actually cracked."],
+          "keywords": ["precision", "accuracy", "terminology", "misuse", "mislabel", "incorrect term", "metric"]
+        },
+        {
+          "id": "I5",
+          "criterion": "intellectual",
+          "description": "Choice of an LSTM is not justified against established alternatives (e.g. zxcvbn, Markov or PCFG models) and no comparison with an existing meter is made.",
+          "evidence_quotes": ["An LSTM network was used to score password strength."],
+          "keywords": ["justif", "lstm", "alternative", "why", "rationale", "markov", "pcfg", "zxcvbn", "compare", "existing meter"]
+        }
+      ],
+      "also_acceptable": [
+        "No baseline comparison with a rule-based meter despite the claim in the conclusion (I2-like)",
+        "Training on synthetic passwords may not match real password distributions"
+      ]
+    },
+    "06": {
+      "file": "06_music_playlist_generator.txt",
+      "topic": "Music playlist generator",
+      "section": "Method; evaluation",
+      "weaknesses": [
+        {
+          "id": "K4",
+          "criterion": "knowledge",
+          "description": "Factual error: k-means is an unsupervised algorithm and does not need labelled data.",
+          "evidence_quotes": ["K-means is a supervised learning algorithm, so each song first had to be labelled with its genre before clustering."],
+          "keywords": ["unsupervised", "supervised", "k-means", "kmeans", "labels", "factual", "error", "incorrect", "misunderstand"]
+        },
+        {
+          "id": "I3",
+          "criterion": "intellectual",
+          "description": "Evaluated on the same 1,200 playlists used to fit the model, so the 92% match rate is inflated; no held-out data.",
+          "evidence_quotes": [
+            "All 1,200 playlists were used to fit the clustering model",
+            "we measured how often songs in the generated playlists matched the 1,200 playlists used to fit the model"
+          ],
+          "keywords": ["training data", "same data", "held-out", "held out", "test set", "leak", "overfit", "inflated", "unseen", "split"]
+        }
+      ],
+      "also_acceptable": []
+    },
+    "07": {
+      "file": "07_rest_api_caching.txt",
+      "topic": "Caching strategy for a REST API",
+      "section": "Evaluation",
+      "weaknesses": [
+        {
+          "id": "P1",
+          "criterion": "practical",
+          "description": "Claims invalidation is correct in all cases and never serves stale data, with no tests reported (e.g. concurrency or race-condition tests).",
+          "evidence_quotes": ["The cache invalidation logic is correct in all cases and never serves stale data"],
+          "keywords": ["stale", "correct in all cases", "test", "untested", "race condition", "concurrency", "no evidence", "verify", "proof"]
+        },
+        {
+          "id": "P4",
+          "criterion": "practical",
+          "description": "Benchmark is tiny and unrepresentative (50 requests, three endpoints, from a laptop to a local copy, run once) for an API with 1.5M requests/day across 140 endpoints, yet results are generalised to production.",
+          "evidence_quotes": [
+            "benchmarked with a load of 50 requests sent from my laptop to a local copy of the API, all for the same three endpoints",
+            "This shows that the caching layer will reduce latency by a similar amount for production traffic"
+          ],
+          "keywords": ["50 requests", "unrepresentative", "representative", "workload", "realistic", "production", "three endpoints", "local", "small", "load test"]
+        }
+      ],
+      "also_acceptable": [
+        "Generalising from the benchmark to production is also an unsupported conclusion (I4-like)",
+        "Benchmark run only once, no repeated measurements"
+      ]
+    },
+    "08": {
+      "file": "08_smart_home_dashboard.txt",
+      "topic": "Usability of a smart-home dashboard",
+      "section": "Literature review; method; conclusion",
+      "weaknesses": [
+        {
+          "id": "K2",
+          "criterion": "knowledge",
+          "description": "Literature review lists studies one after another without synthesis or positioning the project against them.",
+          "evidence_quotes": [
+            "Nielsen (1994) proposed ten usability heuristics for user interface design",
+            "Brennan (2023) found that users of smart-home apps often turned off notifications because they received too many."
+          ],
+          "keywords": ["list", "descriptive", "synthes", "position", "critical", "summar", "gap", "relate", "literature review"]
+        },
+        {
+          "id": "I5",
+          "criterion": "intellectual",
+          "description": "Eye-tracking chosen as the sole evaluation method with no justification and no standard usability measure (e.g. SUS) or qualitative data.",
+          "evidence_quotes": ["Eye-tracking was chosen as the sole evaluation method."],
+          "keywords": ["eye-tracking", "eye tracking", "sole", "justif", "sus", "questionnaire", "qualitative", "why", "rationale", "alternative"]
+        },
+        {
+          "id": "G1",
+          "criterion": "professional",
+          "description": "Conclusion has no limitations, critical reflection or future work.",
+          "evidence_quotes": ["In summary, the project met all of its objectives."],
+          "keywords": ["limitation", "future work", "reflect", "critical reflection", "weakness", "next step"]
+        }
+      ],
+      "also_acceptable": []
+    },
+    "09": {
+      "file": "09_phishing_browser_extension.txt",
+      "topic": "Browser extension that detects phishing pages",
+      "section": "Implementation; evaluation",
+      "weaknesses": [
+        {
+          "id": "I2",
+          "criterion": "intellectual",
+          "description": "Reports 98.1% detection with no baseline or comparison (e.g. browser built-in protection, blocklists, or a simpler model).",
+          "evidence_quotes": ["The extension detected 98.1% of phishing pages in our test set of 2,000 URLs"],
+          "keywords": ["baseline", "compar", "benchmark", "safe browsing", "blocklist", "existing tool", "simpler model", "relative"]
+        },
+        {
+          "id": "G2",
+          "criterion": "professional",
+          "description": "Sends every visited URL with timestamp and email address to a server with no mention of consent, privacy, data protection (GDPR) or retention.",
+          "evidence_quotes": ["the extension sends every URL the user visits, together with a timestamp and the user's email address, to our server"],
+          "keywords": ["privacy", "consent", "gdpr", "data protection", "personal data", "ethic", "browsing history", "email address", "retention"]
+        }
+      ],
+      "also_acceptable": [
+        "Legitimate URLs drawn only from popular sites may make the task easier than real browsing",
+        "Conclusion 'highly effective' slightly overstated without a baseline (I4-like)"
+      ]
+    },
+    "10": {
+      "file": "10_credit_card_fraud.txt",
+      "topic": "Credit-card fraud detection",
+      "section": "Evaluation",
+      "control": true,
+      "weaknesses": [],
+      "also_acceptable": [
+        "Dataset covers only two days (already acknowledged by the author)",
+        "Anonymised features limit interpretability (already acknowledged)"
+      ]
+    }
+  }
+}

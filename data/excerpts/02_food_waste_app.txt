@@ -1,0 +1,17 @@
+5. Implementation and Testing
+
+So this chapter is about how I actually built the app, which was honestly the most fun part of the whole project. The app is called ShareBite and it lets people post leftover food so neighbours can pick it up before it goes in the bin.
+
+I used React Native for the front end because I wanted it to work on both Android and iPhone without writing everything twice, and Firebase for the back end (authentication, the Firestore database and push notifications). Getting the map screen working was a total nightmare, the Google Maps library kept crashing on Android and I lost about a week on it before I found out it was a version clash. Anyway it works now. Users can see food near them on the map and tap a pin to reserve it, and the person who posted it gets a notification straight away, which testers liked a lot (see below).
+
+The main screens are: sign up / log in, the map, "post food" (photo, description, pickup time), my reservations, and a chat screen. The chat was not in the original plan but I added it because people kept asking how they'd arrange pickup. Food posts expire automatically after the pickup time using a scheduled Cloud Function that runs every 15 minutes.
+
+Testing was done by me clicking through all the screens on my own phone and my flatmate's phone, and everything worked fine. I also showed it to five people from my course and they all said they would use it, one said the post button was hard to find so I made it bigger and orange. Some of the results from that are in the next bit but basically people were positive.
+
+Because everything runs on Firebase, the app is fully secure and can handle thousands of users at once without any problems. Firebase also deals with backups so data can't be lost.
+
+One thing I'm quite proud of is the reservation logic. When two people tap "reserve" on the same item at almost the same moment, a Firestore transaction makes sure only the first one gets it and the second person sees a message saying it has already been taken. Before I added this, both people could reserve the same lasagne, which happened once during the demo with my flatmate.
+
+Photos are compressed on the phone before upload so they stay under 300 KB, which made posting much faster on mobile data. I also added a simple report button so users can flag posts that look unsafe or spammy, and flagged posts are hidden until I review them.
+
+Overall I think the implementation went really well and the app does everything I wanted it to do.

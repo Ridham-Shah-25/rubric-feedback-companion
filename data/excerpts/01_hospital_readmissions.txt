@@ -1,0 +1,23 @@
+1.2 Aims and Objectives
+
+Unplanned readmission to hospital shortly after discharge is distressing for patients and costly for health services, and readmission rates are widely used as an indicator of care quality. Diabetic patients are a particularly important group, because complications from poorly managed blood glucose can lead to repeated admissions.
+
+The aim of this project is to explore how machine learning can be used to improve healthcare outcomes for patients.
+
+To work towards this aim, the project has the following objectives:
+1. Review existing approaches to readmission prediction.
+2. Prepare a suitable dataset of hospital encounters.
+3. Train and compare several classification models.
+4. Discuss what the results mean for hospitals.
+
+3.1 Data Preparation
+
+The project uses a publicly available, de-identified dataset of 98,052 encounters for diabetic patients admitted to US hospitals. Each encounter has 47 attributes, including demographics (age band, gender, race), admission type, length of stay, number of lab procedures, number of medications, primary and secondary diagnosis codes, and whether the patient was readmitted within 30 days. Because the data is fully de-identified and released for research use, no further ethical approval was required.
+
+The target variable was converted to a binary label: 1 if the patient was readmitted within 30 days, and 0 otherwise. Only 11.2% of encounters have a positive label, so the classes are imbalanced. This was addressed later by using class weights during training and by reporting precision, recall and the area under the precision-recall curve rather than accuracy alone.
+
+Several columns contain missing values. The weight column is missing for almost all encounters, payer code is missing for around 40%, medical specialty for around half, and race for a small number. To keep the analysis simple, every row containing a missing value was removed, reducing the dataset from 98,052 to 31,410 encounters. No further analysis of the removed rows was carried out.
+
+Diagnosis codes were grouped into nine broad categories (for example circulatory, respiratory and diabetes-related) following the ICD-9 chapter structure, which reduced more than 700 distinct codes to a manageable number of features. Categorical variables were one-hot encoded, and numerical variables were standardised using the mean and standard deviation of the training set only, to avoid information leaking from the test set.
+
+Finally, the data was split into training (70%), validation (15%) and test (15%) sets. The split was stratified on the readmission label so that each set has the same proportion of positive cases, and patients with more than one encounter were kept within a single set so that the model cannot memorise individual patients.

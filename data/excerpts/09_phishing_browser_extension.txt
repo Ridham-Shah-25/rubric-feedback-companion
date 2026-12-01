@@ -1,0 +1,17 @@
+4. Implementation
+
+PhishGuard is a browser extension for Chrome and Firefox that warns users before they enter details on a phishing page. When a page loads, the extension extracts 24 features from the URL and the page content. URL features include the length of the URL, the number of subdomains, whether the domain contains an IP address, and whether it contains brand names that do not match the registered domain (for example "paypal-login-secure.com"). Page features include whether the page contains a password field, whether forms submit to a different domain, and how many links point to external sites.
+
+The features are passed to a gradient-boosted decision tree model that runs locally inside the extension, so that a decision can be made in under 50 milliseconds without waiting for a server. If the predicted probability of phishing is above 0.7, the extension displays a full-page warning and disables password fields until the user confirms they want to continue.
+
+To improve the model, the extension sends every URL the user visits, together with a timestamp and the user's email address, to our server. These logs are used to find new phishing pages and to retrain the model every week. When a user clicks "this page is safe" on a warning, that feedback is also sent to the server and the page is added to an allow-list for that user.
+
+5. Evaluation
+
+The model was trained on 18,000 URLs (9,000 phishing and 9,000 legitimate). Phishing URLs were taken from a public community-maintained phishing feed, and legitimate URLs from a list of popular websites. A separate test set of 2,000 URLs (1,000 phishing and 1,000 legitimate) was collected two weeks later from the same sources, so that none of the test URLs were seen during training and the test set includes phishing pages created after the model was trained.
+
+The extension detected 98.1% of phishing pages in our test set of 2,000 URLs, with a false positive rate of 1.4%, meaning that 14 legitimate pages were wrongly flagged. Most of the false positives were login pages for small companies that host their sign-in form on a separate domain.
+
+The most important features, according to the model's feature importance scores, were brand names in the domain that did not match the registered owner, forms submitting to a different domain, and very recently registered domains. Pages hosted on free web-hosting services were also strongly associated with phishing.
+
+These results show that PhishGuard is highly effective at detecting phishing pages and can protect users from entering their details on fraudulent websites.
