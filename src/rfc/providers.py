@@ -16,6 +16,7 @@ from __future__ import annotations
 import hashlib
 import json
 import os
+import sys
 import time
 from abc import ABC, abstractmethod
 from dataclasses import asdict, dataclass
@@ -65,10 +66,14 @@ class GeminiProvider(BaseProvider):
         api_key: str | None = None,
         temperature: float = DEFAULT_TEMPERATURE,
         timeout_s: float = 120,
+        thinking: str | None = None,
         client=None,  # injectable for tests
     ):
-        self.model = model or os.getenv("GEMINI_MODEL", "gemini-3.8-flash")
+        self.model = model or os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
         self.temperature = temperature
+        # Newer Gemini models "think" before answering by default, which is
+        # slow. "low" is enough for this task; "default" keeps the model's own.
+        self.thinking = (thinking or os.getenv("GEMINI_THINKING", "low")).lower()
         if client is None:
             from google import genai
             from google.genai import types
@@ -92,6 +97,10 @@ class GeminiProvider(BaseProvider):
             seed=run,
             response_mime_type="application/json",
             response_json_schema=schema.model_json_schema(),
+            thinking_config=(
+                None if self.thinking == "default"
+                else types.ThinkingConfig(thinking_level=self.thinking)
+            ),
         )
         start = time.perf_counter()
         resp = self._call_with_retry(user, config)
@@ -120,6 +129,7 @@ class GeminiProvider(BaseProvider):
                 code = getattr(e, "code", None)
                 if code not in self.RETRY_CODES or wait is None:
                     raise
+                print(f"[gemini] {code} from {self.model}; retrying in {wait}s", file=sys.stderr)
                 time.sleep(wait)
 
 

@@ -41,10 +41,10 @@ Legend: ✅ done · ⬜ to do · 👉 next up
 |---|---|---|---|---|
 | ✅ | Claude | `schemas.py`, `providers.py` (Gemini, Ollama, Cached, Recording; retry on 429/503) + tests | — | |
 | ✅ | Claude | `tests/test_grounding.py`: test cases written first, as my target | — | |
-| 👉 | **Me** | **Write `grounding.py`** (~30 lines) until the tests pass | 45 min | Best talking point: "how do you stop the AI inventing evidence?" Must be able to write it from memory |
-| 👉 | **Me** | **Write first version of both prompts** (`staff_criterion.yaml`, `student_coach.yaml`). Checklist + placeholders in `prompts/README.md` | 1–1.5 hrs | Will be asked "how did you handle prompts?" Honest answer must be "I wrote them" |
-| ⬜ | Claude | Review my prompts; write `prompts.py` and `pipeline.py` (validate → retry → grounding) | — | |
-| ⬜ | Both | Claude walks me through the retry logic; I run one excerpt end to end in the terminal | 20 min | |
+| ✅ | Claude (I review) | **Write `grounding.py`** (~30 lines) until the tests pass; Claude wrote it, then walked me through it | 15 min | Best talking point: "how do you stop the AI inventing evidence?" Must be able to write it from memory |
+| ✅ | **Me** | **Write first version of both prompts** (`staff_criterion.yaml`, `student_coach.yaml`). Checklist + placeholders in `prompts/README.md` | 1–1.5 hrs | Will be asked "how did you handle prompts?" Honest answer must be "I wrote them" |
+| ✅ | Claude | Review my prompts; write `prompts.py` and `pipeline.py` (validate → retry → grounding) + `scripts/run_excerpt.py` | — | |
+| 👉 | Both | Claude walks me through the retry logic; I run one excerpt end to end in the terminal | 20 min | `scripts/run_excerpt.py 01 --provider gemini --student` |
 
 ## Phase 3: App
 

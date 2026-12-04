@@ -120,3 +120,19 @@ def test_gemini_does_not_retry_on_400(monkeypatch):
     provider = p.GeminiProvider(model="g", client=SimpleNamespace(models=Models()))
     with pytest.raises(BadRequest):
         provider.complete("S", "U", StudentPlan)
+
+
+def test_gemini_thinking_low_by_default(monkeypatch):
+    monkeypatch.delenv("GEMINI_THINKING", raising=False)
+    seen = {}
+
+    class Models:
+        def generate_content(self, model, contents, config):
+            seen["config"] = config
+            return SimpleNamespace(text="{}", usage_metadata=None)
+
+    p.GeminiProvider(model="g", client=SimpleNamespace(models=Models())).complete("S", "U", StudentPlan)
+    assert seen["config"].thinking_config.thinking_level.lower() == "low"
+
+    p.GeminiProvider(model="g", thinking="default", client=SimpleNamespace(models=Models())).complete("S", "U", StudentPlan)
+    assert seen["config"].thinking_config is None
