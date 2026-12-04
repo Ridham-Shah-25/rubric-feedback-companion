@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"criterion\": \"knowledge\",\n  \"suggested_band\": \"C\",\n  \"suggested_step\": 55,\n  \"strengths\": [\n    {\n      \"point\": \"The student demonstrates an understanding of data preprocessing considerations such as class imbalance and avoiding data leakage.\",\n      \"quote\": \"numerical variables were standardised using the mean and standard deviation of the training set only, to avoid information leaking from the test set.\"\n    }\n  ],\n  \"improvements\": [\n    {\n      \"point\": \"The review of existing approaches is stated only as a high-level objective rather than being demonstrated with specific literature or specialist reading in the excerpt.\",\n      \"quote\": \"Review existing approaches to readmission prediction.\"\n    }\n  ],\n  \"feed_forward_actions\": [\n    \"Integrate specific academic literature and existing systems into the background section to demonstrate specialist reading.\"\n  ],\n  \"confidence\": \"low\"\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 2.093,
+  "input_tokens": 2016,
+  "output_tokens": 209
+}

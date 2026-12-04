@@ -124,21 +124,40 @@ def run_staff_all(
     return [run_staff(provider, excerpt, c.id, rubric, template, run) for c in rubric.criteria]
 
 
-def feedback_to_text(feedback: list[StaffCriterionFeedback], rubric: Rubric) -> str:
-    """Plain-text version of the approved feedback, for the Student Coach prompt.
+def feedback_body(fb: StaffCriterionFeedback) -> str:
+    """Editable plain-text version of one criterion's draft (what the marker edits).
 
     Bands and steps are deliberately left out: the coach never talks about marks.
     """
-    parts = []
-    for fb in feedback:
-        lines = [f"## {rubric.criterion(fb.criterion).name} ({fb.criterion})", "Strengths:"]
-        lines += [f'- {p.point} (quote: "{p.quote}")' for p in fb.strengths]
-        lines.append("Improvements:")
-        lines += [f'- {p.point} (quote: "{p.quote}")' for p in fb.improvements]
-        lines.append("Next steps:")
-        lines += [f"- {a}" for a in fb.feed_forward_actions]
-        parts.append("\n".join(lines))
-    return "\n\n".join(parts)
+    lines = ["Strengths:"]
+    lines += [f'- {p.point} (quote: "{p.quote}")' for p in fb.strengths]
+    lines.append("Improvements:")
+    lines += [f'- {p.point} (quote: "{p.quote}")' for p in fb.improvements]
+    lines.append("Next steps:")
+    lines += [f"- {a}" for a in fb.feed_forward_actions]
+    return "\n".join(lines)
+
+
+def approved_text(sections: list[tuple[str, str]], rubric: Rubric) -> str:
+    """Join (criterion_id, marker-approved text) pairs into the Student Coach input."""
+    return "\n\n".join(
+        f"## {rubric.criterion(cid).name} ({cid})\n{text.strip()}" for cid, text in sections
+    )
+
+
+def feedback_to_text(feedback: list[StaffCriterionFeedback], rubric: Rubric) -> str:
+    """Approved text built from unedited drafts (same result as accepting them as-is)."""
+    return approved_text([(fb.criterion, feedback_body(fb)) for fb in feedback], rubric)
+
+
+def run_student_text(
+    provider: BaseProvider, feedback_text: str, rubric: Rubric | None = None, run: int = 0
+) -> Generation:
+    """Student Coach on marker-approved feedback text (possibly edited by the marker)."""
+    rubric = rubric or load_rubric()
+    prompt = load_prompt("student_coach")
+    system, user = render_student(prompt, rubric, feedback_text)
+    return generate_validated(provider, system, user, StudentPlan, run=run)
 
 
 def run_student(
@@ -148,6 +167,4 @@ def run_student(
     run: int = 0,
 ) -> Generation:
     rubric = rubric or load_rubric()
-    prompt = load_prompt("student_coach")
-    system, user = render_student(prompt, rubric, feedback_to_text(feedback, rubric))
-    return generate_validated(provider, system, user, StudentPlan, run=run)
+    return run_student_text(provider, feedback_to_text(feedback, rubric), rubric, run)

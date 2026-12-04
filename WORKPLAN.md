@@ -44,14 +44,14 @@ Legend: ✅ done · ⬜ to do · 👉 next up
 | ✅ | Claude (I review) | **Write `grounding.py`** (~30 lines) until the tests pass; Claude wrote it, then walked me through it | 15 min | Best talking point: "how do you stop the AI inventing evidence?" Must be able to write it from memory |
 | ✅ | **Me** | **Write first version of both prompts** (`staff_criterion.yaml`, `student_coach.yaml`). Checklist + placeholders in `prompts/README.md` | 1–1.5 hrs | Will be asked "how did you handle prompts?" Honest answer must be "I wrote them" |
 | ✅ | Claude | Review my prompts; write `prompts.py` and `pipeline.py` (validate → retry → grounding) + `scripts/run_excerpt.py` | — | |
-| 👉 | Both | Claude walks me through the retry logic; I run one excerpt end to end in the terminal | 20 min | `scripts/run_excerpt.py 01 --provider gemini --student` |
+| ✅ | Both | Claude walks me through the retry logic; I run one excerpt end to end in the terminal | 20 min | `scripts/run_excerpt.py 01 --provider gemini --student` |
 
 ## Phase 3: App
 
 | Status | Owner | Task | Time | Why it's mine / notes |
 |---|---|---|---|---|
-| ⬜ | Claude | Streamlit app: criterion cards, edit/accept, suggested band labelled as suggestion, .md export, Student Coach tab, cached mode by default | — | |
-| ⬜ | **Me** | Click through it as a marker would; say what feels wrong | 20 min | |
+| ✅ | Claude | Streamlit app: criterion cards, edit/accept, suggested band labelled as suggestion, .md export, Student Coach tab, cached mode by default (+ headless app test, demo cache for excerpt 01) | — | |
+| 👉 | **Me** | Click through it as a marker would; say what feels wrong | 20 min | Add `ALLOW_LIVE=1` to `.env`, then `.venv/bin/streamlit run app/streamlit_app.py` |
 
 ## Phase 4: Evaluation
 

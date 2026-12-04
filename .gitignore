@@ -17,3 +17,6 @@ venv/
 .DS_Store
 .vscode/
 .claude/
+
+# Streamlit auto-created agent skill link (points into local .venv)
+.agents/
