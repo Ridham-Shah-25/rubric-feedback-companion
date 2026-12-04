@@ -51,14 +51,14 @@ Legend: ✅ done · ⬜ to do · 👉 next up
 | Status | Owner | Task | Time | Why it's mine / notes |
 |---|---|---|---|---|
 | ✅ | Claude | Streamlit app: criterion cards, edit/accept, suggested band labelled as suggestion, .md export, Student Coach tab, cached mode by default (+ headless app test, demo cache for excerpt 01) | — | |
-| 👉 | **Me** | Click through it as a marker would; say what feels wrong | 20 min | Add `ALLOW_LIVE=1` to `.env`, then `.venv/bin/streamlit run app/streamlit_app.py` |
+| ✅ | **Me** | Click through it as a marker would; say what feels wrong | 20 min | Add `ALLOW_LIVE=1` to `.env`, then `.venv/bin/streamlit run app/streamlit_app.py` |
 
 ## Phase 4: Evaluation
 
 | Status | Owner | Task | Time | Why it's mine / notes |
 |---|---|---|---|---|
-| ⬜ | Claude | `evaluate.py` + `run_eval.py` (all metrics, `--save-cache`, report writer) | — | |
-| ⬜ | **Me** | Run the eval (Gemini + Ollama) | 10 min + run time | My keys |
+| ✅ | Claude | `evaluate.py` + `run_eval.py` (all metrics, resumable cache, recall review CSV, report writer) | — | |
+| 👉 | **Me** | Run the eval (Gemini + Ollama) | 10 min + run time | My keys |
 | ⬜ | **Me** | **Check weakness recall by hand**: keyword matching misses some catches and counts some false ones | 45 min | Judgement |
 | ⬜ | **Me** | **Write the interpretation** section of `eval_gate.md`: what worked, what didn't, why. Claude gives structure + reviews | 30 min | Shows evaluation judgement, like the T20 XGBoost-vs-LR finding |
 | ⬜ | **Me** | Optional: one round of prompt tuning based on failures, rerun | 30 min | "I iterated" story |

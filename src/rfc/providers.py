@@ -239,6 +239,34 @@ class RecordingProvider(BaseProvider):
         return resp
 
 
+class CacheFirstProvider(BaseProvider):
+    """Replay a saved response if one exists, otherwise call live and save it.
+
+    Makes long evaluation runs resumable: re-running after a crash or rate
+    limit only calls the API for prompts not answered yet. Latency and token
+    counts come from the original live call.
+    """
+
+    def __init__(self, inner: BaseProvider, cache_dir: Path = CACHE_DIR):
+        self.inner = inner
+        self.name = inner.name
+        self.model = inner.model
+        self._cache = CachedProvider(source=inner.name, cache_dir=cache_dir)
+        self._recorder = RecordingProvider(inner, cache_dir=cache_dir)
+        self.hits = 0
+        self.misses = 0
+
+    def complete(self, system, user, schema, run=0):
+        try:
+            resp = self._cache.complete(system, user, schema, run=run)
+            self.hits += 1
+            resp.provider = self.inner.name
+            return resp
+        except CacheMiss:
+            self.misses += 1
+            return self._recorder.complete(system, user, schema, run=run)
+
+
 def get_provider(name: str | None = None, record: bool = False) -> BaseProvider:
     """Build a provider by name ('gemini' | 'ollama' | 'cached').
 
