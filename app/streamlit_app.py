@@ -172,7 +172,7 @@ with staff_tab:
                     text = st.text_area(
                         "Feedback for the student (edit freely)",
                         key=f"text_{state_key}_{c.id}",
-                        height=260,
+                        height=420,
                     )
                     band = st.selectbox(
                         "Your band for this criterion",
@@ -243,7 +243,15 @@ with coach_tab:
     if not sections:
         st.info("Accept at least one criterion in the **Staff Companion** tab first.")
     else:
-        st.caption(f"Using approved feedback for {len(sections)} criteria.")
+        n = len(sections)
+        st.caption(
+            f"Using approved feedback for {n} {'criterion' if n == 1 else 'criteria'}. "
+            "Priorities come from the **improvements and next steps**; strengths are not turned into tasks."
+        )
+        with st.expander("Feedback this plan is based on", expanded=True):
+            for cid, text in sections:
+                st.markdown(f"**{RUBRIC.criterion(cid).name}**")
+                st.text(text.strip())
         if st.button("Create action plan", type="primary", key=f"coach_{state_key}"):
             with st.spinner("Writing the action plan…"):
                 st.session_state[f"plan_{state_key}"] = run_student_text(

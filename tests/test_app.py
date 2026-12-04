@@ -54,3 +54,13 @@ def test_marker_flow_draft_accept_export_and_coach(app):
     headers = [s.value for s in app.subheader]
     assert "Your priorities" in headers and "Questions for your supervisor" in headers
     assert not app.warning or all("not found" in w.value for w in app.warning)
+
+
+@pytest.mark.skipif(not CACHE.exists() or not any(CACHE.glob("*.json")), reason="no cached responses")
+def test_coach_shows_the_feedback_it_uses(app):
+    key = "01:cached"
+    app.button(key=f"draft_{key}").click().run()
+    app.checkbox(key=f"accept_{key}_intellectual").check().run()
+    assert any("1 criterion." in c.value for c in app.caption)
+    assert any(e.label == "Feedback this plan is based on" for e in app.expander)
+    assert any("Improvements:" in t.value for t in app.text)
