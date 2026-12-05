@@ -58,10 +58,10 @@ Legend: ✅ done · ⬜ to do · 👉 next up
 | Status | Owner | Task | Time | Why it's mine / notes |
 |---|---|---|---|---|
 | ✅ | Claude | `evaluate.py` + `run_eval.py` (all metrics, resumable cache, recall review CSV, report writer) | — | |
-| 👉 | **Me** | Run the eval (Gemini + Ollama) | 10 min + run time | My keys |
-| ⬜ | **Me** | **Check weakness recall by hand**: keyword matching misses some catches and counts some false ones | 45 min | Judgement |
-| ⬜ | **Me** | **Write the interpretation** section of `eval_gate.md`: what worked, what didn't, why. Claude gives structure + reviews | 30 min | Shows evaluation judgement, like the T20 XGBoost-vs-LR finding |
-| ⬜ | **Me** | Optional: one round of prompt tuning based on failures, rerun | 30 min | "I iterated" story |
+| ✅ | Claude | Run the eval (Gemini + Ollama) | — | Ran in background; 0 failed calls |
+| ✅ | Both | **Check weakness recall by hand**: keyword matching misses some catches and counts some false ones | 5 min | Claude proposed verdicts + reasons; I reviewed. Gemini 58%, Ollama 32% |
+| 👉 | **Me** | **Write the interpretation** section of `eval_gate.md`: what worked, what didn't, why. Claude gives structure + reviews | 30 min | Shows evaluation judgement, like the T20 XGBoost-vs-LR finding |
+| ⏭️ | **Me** | Skipped — Optional: one round of prompt tuning based on failures, rerun | 30 min | "I iterated" story |
 
 ## Phase 5: Ship
 
