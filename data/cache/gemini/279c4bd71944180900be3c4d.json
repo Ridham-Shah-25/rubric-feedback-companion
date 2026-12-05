@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"criterion\": \"practical\",\n  \"suggested_band\": \"C\",\n  \"suggested_step\": 55,\n  \"strengths\": [\n    {\n      \"point\": \"The evaluation effectively processes application-related email data to measure accuracy and time savings.\",\n      \"quote\": \"Across the two weeks, participants received 64 application-related emails. The agent classified 57 of them correctly (89%).\"\n    }\n  ],\n  \"improvements\": [\n    {\n      \"point\": \"The implementation and evaluation are limited by a very small participant pool and lack broader contextual testing.\",\n      \"quote\": \"The agent was evaluated with three participants, all of whom were friends from my course who were applying for graduate roles at the time.\"\n    }\n  ],\n  \"feed_forward_actions\": [\n    \"Expand the evaluation by testing the agent with a larger and more diverse group of participants beyond course friends.\"\n  ],\n  \"confidence\": \"medium\"\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 5.604,
+  "input_tokens": 2073,
+  "output_tokens": 222
+}

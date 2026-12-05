@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"criterion\": \"practical\",\n  \"suggested_band\": \"A\",\n  \"suggested_step\": 75,\n  \"strengths\": [\n    {\n      \"point\": \"The system architecture is sophisticated and well-engineered, deploying eleven microservices on a Kubernetes cluster.\",\n      \"quote\": \"The system is deployed as eleven microservices on a Kubernetes cluster, each with its own PostgreSQL database.\"\n    },\n    {\n      \"point\": \"Data processing is handled effectively through document splitting, vector embedding generation, and automated nightly refreshes.\",\n      \"quote\": \"The university's FAQ and policy pages (412 pages in total) were downloaded, split into passages of roughly 300 words with a 50-word overlap, and converted into vector embeddings.\"\n    }\n  ],\n  \"improvements\": [\n    {\n      \"point\": \"The excerpt details the architecture and data processing pipeline but lacks a discussion of testing methodologies or empirical performance evaluation results to demonstrate software reliability.\",\n      \"quote\": \"The system is deployed as eleven microservices on a Kubernetes cluster, each with its own PostgreSQL database.\"\n    }\n  ],\n  \"feed_forward_actions\": [\n    \"Add a section detailing the unit and integration testing strategies used across the microservices, including coverage metrics.\"\n  ],\n  \"confidence\": \"medium\"\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 2.07,
+  "input_tokens": 2131,
+  "output_tokens": 299
+}

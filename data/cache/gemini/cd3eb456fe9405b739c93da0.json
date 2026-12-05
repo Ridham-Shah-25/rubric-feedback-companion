@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"criterion\": \"professional\",\n  \"suggested_band\": \"C\",\n  \"suggested_step\": 55,\n  \"strengths\": [\n    {\n      \"point\": \"The student reflects on specific technical challenges encountered during development, such as debugging map library crashes.\",\n      \"quote\": \"Getting the map screen working was a total nightmare, the Google Maps library kept crashing on Android and I lost about a week on it before I found out it was a version clash.\"\n    },\n    {\n      \"point\": \"The student demonstrates an ability to act upon feedback gathered during testing by modifying the user interface.\",\n      \"quote\": \"one said the post button was hard to find so I made it bigger and orange.\"\n    }\n  ],\n  \"improvements\": [\n    {\n      \"point\": \"The academic style is overly informal in places, which detracts from the professional tone required for an MSc report.\",\n      \"quote\": \"So this chapter is about how I actually built the app, which was honestly the most fun part of the whole project.\"\n    }\n  ],\n  \"feed_forward_actions\": [\n    \"Revise the text to maintain a formal academic tone throughout, removing colloquialisms such as 'total nightmare' and 'honestly'.\"\n  ],\n  \"confidence\": \"medium\"\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 11.967,
+  "input_tokens": 2138,
+  "output_tokens": 292
+}

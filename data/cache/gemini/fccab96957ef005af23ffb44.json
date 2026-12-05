@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"criterion\": \"knowledge\",\n  \"suggested_band\": \"C\",\n  \"suggested_step\": 55,\n  \"strengths\": [\n    {\n      \"point\": \"The author demonstrates practical understanding of mobile application architecture and backend services such as Firebase.\",\n      \"quote\": \"I used React Native for the front end because I wanted it to work on both Android and iPhone without writing everything twice, and Firebase for the back end\"\n    },\n    {\n      \"point\": \"The report shows comprehension of concurrency control concepts through the implementation of database transactions.\",\n      \"quote\": \"a Firestore transaction makes sure only the first one gets it and the second person sees a message saying it has already been taken\"\n    }\n  ],\n  \"improvements\": [\n    {\n      \"point\": \"The discussion of system capabilities relies on unsubstantiated assertions rather than rigorous technical analysis, reflecting a generalised understanding.\",\n      \"quote\": \"the app is fully secure and can handle thousands of users at once without any problems\"\n    }\n  ],\n  \"feed_forward_actions\": [\n    \"Include load testing data or theoretical complexity analysis to support claims about handling thousands of users.\"\n  ],\n  \"confidence\": \"low\"\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 10.531,
+  "input_tokens": 1980,
+  "output_tokens": 274
+}

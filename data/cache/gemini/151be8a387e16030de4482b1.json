@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"criterion\": \"practical\",\n  \"suggested_band\": \"A\",\n  \"suggested_step\": 75,\n  \"strengths\": [\n    {\n      \"point\": \"The implementation demonstrates proficient use of specialist tools by running a gradient-boosted decision tree model locally within a browser extension.\",\n      \"quote\": \"The features are passed to a gradient-boosted decision tree model that runs locally inside the extension\"\n    },\n    {\n      \"point\": \"Data processing is handled effectively to evaluate model performance on a temporally separated test set.\",\n      \"quote\": \"A separate test set of 2,000 URLs (1,000 phishing and 1,000 legitimate) was collected two weeks later from the same sources\"\n    }\n  ],\n  \"improvements\": [\n    {\n      \"point\": \"The logging mechanism transmits sensitive user credentials and browsing activity without apparent anonymisation, which lacks critical appreciation of privacy and digital wellbeing standards.\",\n      \"quote\": \"the extension sends every URL the user visits, together with a timestamp and the user's email address, to our server.\"\n    }\n  ],\n  \"feed_forward_actions\": [\n    \"Implement data anonymisation or hashing for user emails and visited URLs before sending logs to the server to protect user privacy.\"\n  ],\n  \"confidence\": \"high\"\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 1.44,
+  "input_tokens": 2131,
+  "output_tokens": 303
+}

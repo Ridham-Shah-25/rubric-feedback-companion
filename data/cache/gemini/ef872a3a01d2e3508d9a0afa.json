@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"criterion\": \"knowledge\",\n  \"suggested_band\": \"C\",\n  \"suggested_step\": 55,\n  \"strengths\": [\n    {\n      \"point\": \"The report demonstrates practical understanding of caching mechanisms, incorporating Redis as an in-memory store and configuring eviction policies.\",\n      \"quote\": \"Redis was configured with a maximum memory of 2 GB and a least-recently-used eviction policy, so that the least useful entries are removed first if memory runs out.\"\n    }\n  ],\n  \"improvements\": [\n    {\n      \"point\": \"The evaluation and discussion show a generalised understanding of performance metrics and traffic assumptions without engaging critically with existing literature or benchmarking methodologies.\",\n      \"quote\": \"This shows that the caching layer will reduce latency by a similar amount for production traffic, including at the start of term.\"\n    }\n  ],\n  \"feed_forward_actions\": [\n    \"Discuss relevant literature on caching strategies in distributed systems and compare your tag-based invalidation approach with existing pub-sub or write-through caching patterns.\"\n  ],\n  \"confidence\": \"medium\"\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 3.873,
+  "input_tokens": 2015,
+  "output_tokens": 248
+}

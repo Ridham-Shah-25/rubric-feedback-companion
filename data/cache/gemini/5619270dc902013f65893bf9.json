@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"criterion\": \"professional\",\n  \"suggested_band\": \"C\",\n  \"suggested_step\": 55,\n  \"strengths\": [\n    {\n      \"point\": \"The report demonstrates ethical accountability by noting that participant consent was properly gathered and participation was voluntary.\",\n      \"quote\": \"Each participant gave informed consent and could withdraw at any time.\"\n    }\n  ],\n  \"improvements\": [\n    {\n      \"point\": \"The conclusion overstates the generalisability and readiness of the tool based on a tiny sample size of friends, which lacks critical academic objectivity.\",\n      \"quote\": \"The agent is therefore ready to be released to the wider student population.\"\n    }\n  ],\n  \"feed_forward_actions\": [\n    \"Temper claims in the conclusion by explicitly acknowledging limitations regarding sample size and diversity.\"\n  ],\n  \"confidence\": \"medium\"\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 2.763,
+  "input_tokens": 2107,
+  "output_tokens": 200
+}

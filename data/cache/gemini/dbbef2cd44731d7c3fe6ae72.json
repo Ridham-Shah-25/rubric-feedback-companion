@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"criterion\": \"practical\",\n  \"suggested_band\": \"A\",\n  \"suggested_step\": 75,\n  \"strengths\": [\n    {\n      \"point\": \"The project demonstrates a clear and applied methodology for evaluating the software redesign using appropriate experimental techniques.\",\n      \"quote\": \"Sixteen participants (aged 21 to 67) completed six tasks on both the original and the redesigned dashboard, in a counterbalanced order, while a screen-based eye tracker recorded their gaze.\"\n    },\n    {\n      \"point\": \"Quantitative data processing effectively supports the evaluation, yielding clear metrics on user performance.\",\n      \"quote\": \"Participants completed tasks 23% faster with the redesigned dashboard (mean 41 seconds compared with 53 seconds), needed fewer fixations before finding the correct control (mean 4.2 compared with 7.9), and made fewer errors (5 errors compared with 14 across all participants).\"\n    }\n  ],\n  \"improvements\": [\n    {\n      \"point\": \"The excerpt focuses primarily on the evaluation results rather than detailing the technical implementation or the digital tools and technologies used to build the software prototype.\",\n      \"quote\": \"The project redesigned the dashboard of an open-source smart-home app, which shows the status of lights, heating, door locks and cameras on a single screen.\"\n    }\n  ],\n  \"feed_forward_actions\": [\n    \"Include a dedicated implementation section detailing the software architecture, tools, and technologies used to build the redesigned dashboard.\"\n  ],\n  \"confidence\": \"medium\"\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 1.668,
+  "input_tokens": 2128,
+  "output_tokens": 350
+}

@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"criterion\": \"intellectual\",\n  \"suggested_band\": \"A\",\n  \"suggested_step\": 75,\n  \"strengths\": [\n    {\n      \"point\": \"The student demonstrates rigorous experimental design by avoiding random splits and instead utilizing a time-based split to prevent data leakage.\",\n      \"quote\": \"The data was therefore split by time: the first 70% of transactions for training, the next 15% for validation and the final 15% for testing.\"\n    },\n    {\n      \"point\": \"The evaluation shows strong critical awareness regarding appropriate metrics for highly imbalanced datasets, avoiding misleading accuracy figures.\",\n      \"quote\": \"Accuracy is misleading for such imbalanced data: a model that predicts \\\"not fraud\\\" for every transaction is 99.8% accurate but catches no fraud.\"\n    }\n  ],\n  \"improvements\": [\n    {\n      \"point\": \"While bootstrapping is used to test significance, the discussion on the limits of the test set size could be extended further to evaluate broader generalisability.\",\n      \"quote\": \"With only 74 fraudulent transactions in the test set, each missed fraud changes recall by more than one percentage point.\"\n    }\n  ],\n  \"feed_forward_actions\": [\n    \"Include additional evaluation metrics such as the False Positive Rate or ROC-AUC to provide a more comprehensive view of model performance alongside PR-AUC.\"\n  ],\n  \"confidence\": \"high\"\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 1.417,
+  "input_tokens": 2392,
+  "output_tokens": 326
+}

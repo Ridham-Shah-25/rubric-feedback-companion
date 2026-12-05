@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"criterion\": \"intellectual\",\n  \"suggested_band\": \"B\",\n  \"suggested_step\": 65,\n  \"strengths\": [\n    {\n      \"point\": \"The student demonstrates sound experimental design by choosing appropriate metrics to handle class imbalance.\",\n      \"quote\": \"This was addressed later by using class weights during training and by reporting precision, recall and the area under the precision-recall curve rather than accuracy alone.\"\n    },\n    {\n      \"point\": \"Appropriate preventative measures are taken during data preparation to avoid information leakage.\",\n      \"quote\": \"numerical variables were standardised using the mean and standard deviation of the training set only, to avoid information leaking from the test set.\"\n    }\n  ],\n  \"improvements\": [\n    {\n      \"point\": \"The project aim is overly broad and lacks sufficient abstraction or sharpness regarding the specific research question.\",\n      \"quote\": \"The aim of this project is to explore how machine learning can be used to improve healthcare outcomes for patients.\"\n    }\n  ],\n  \"feed_forward_actions\": [\n    \"Refine the project aim to state a precise, testable research question rather than a broad exploratory objective.\"\n  ],\n  \"confidence\": \"high\"\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 1.309,
+  "input_tokens": 2301,
+  "output_tokens": 276
+}

@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"criterion\": \"practical\",\n  \"suggested_band\": \"C\",\n  \"suggested_step\": 55,\n  \"strengths\": [\n    {\n      \"point\": \"The student implemented a Redis caching layer and described its architectural design appropriately.\",\n      \"quote\": \"The caching layer sits between the API and the PostgreSQL database and uses Redis as an in-memory store.\"\n    }\n  ],\n  \"improvements\": [\n    {\n      \"point\": \"The benchmarking methodology is limited as it was run from a single laptop with a small request load, lacking robust testing across varied contexts.\",\n      \"quote\": \"To measure the effect of the cache, the API was benchmarked with a load of 50 requests sent from my laptop to a local copy of the API\"\n    }\n  ],\n  \"feed_forward_actions\": [\n    \"Run benchmarks using a distributed load testing tool such as Locust or JMeter from a separate machine to better simulate production traffic.\"\n  ],\n  \"confidence\": \"medium\"\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 1.326,
+  "input_tokens": 2139,
+  "output_tokens": 231
+}

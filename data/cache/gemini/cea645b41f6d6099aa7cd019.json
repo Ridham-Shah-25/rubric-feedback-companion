@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"criterion\": \"knowledge\",\n  \"suggested_band\": \"B\",\n  \"suggested_step\": 65,\n  \"strengths\": [\n    {\n      \"point\": \"The report demonstrates a detailed understanding of specialist machine learning concepts and password security mechanisms by employing an LSTM network to evaluate password guessability.\",\n      \"quote\": \"An LSTM network was used to score password strength.\"\n    },\n    {\n      \"point\": \"The student shows familiarity with relevant data generation techniques and threat modeling practices such as cracking tool configurations.\",\n      \"quote\": \"An additional 20,000 passwords were generated synthetically by sampling from common patterns\"\n    }\n  ],\n  \"improvements\": [\n    {\n      \"point\": \"While the project applies specialist models, it lacks engagement with wider academic literature or formal citations surrounding password-strength estimation and neural network-based cracking models.\",\n      \"quote\": \"This project builds and evaluates a meter that estimates how easy a password is to guess.\"\n    }\n  ],\n  \"feed_forward_actions\": [\n    \"Integrate citations to foundational academic literature on neural password strength meters and Markov or LSTM password cracking models in the background section.\"\n  ],\n  \"confidence\": \"medium\"\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 1.771,
+  "input_tokens": 2022,
+  "output_tokens": 277
+}

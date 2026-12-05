@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"criterion\": \"professional\",\n  \"suggested_band\": \"A\",\n  \"suggested_step\": 75,\n  \"strengths\": [\n    {\n      \"point\": \"The report demonstrates clear, professional communication with an appropriate academic structure and tone.\",\n      \"quote\": \"This chapter evaluates the fraud-detection models described in Chapter 4 on the public, anonymised European credit-card dataset\"\n    },\n    {\n      \"point\": \"There is a well-developed critical evaluation of the project's limitations and practical constraints.\",\n      \"quote\": \"The dataset covers only two days, so it cannot show whether the model stays accurate as fraud patterns change over months\"\n    }\n  ],\n  \"improvements\": [\n    {\n      \"point\": \"The excerpt could further expand on ethical accountabilities regarding data usage beyond a brief mention of anonymisation.\",\n      \"quote\": \"Most features are principal components produced by the data provider to protect cardholder privacy\"\n    }\n  ],\n  \"feed_forward_actions\": [\n    \"Include a dedicated subsection explicitly discussing the ethical and legal considerations of deploying financial machine learning models in production.\"\n  ],\n  \"confidence\": \"high\"\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 2.752,
+  "input_tokens": 2265,
+  "output_tokens": 268
+}

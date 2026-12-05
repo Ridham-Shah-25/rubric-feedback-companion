@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"criterion\": \"knowledge\",\n  \"suggested_band\": \"C\",\n  \"suggested_step\": 55,\n  \"strengths\": [\n    {\n      \"point\": \"The student demonstrates an understanding of data preprocessing techniques, specifically applying standardisation correctly to avoid data leakage.\",\n      \"quote\": \"numerical variables were standardised using the mean and standard deviation of the training set only, to avoid information leaking from the test set\"\n    }\n  ],\n  \"improvements\": [\n    {\n      \"point\": \"The review of existing approaches is currently limited to a brief objective statement rather than a detailed discussion of specialist literature, falling short of the B/A bands where the work should be informed by specialist reading.\",\n      \"quote\": \"1. Review existing approaches to readmission prediction.\"\n    }\n  ],\n  \"feed_forward_actions\": [\n    \"Expand the background section to include a review of specific academic literature and existing predictive models for hospital readmissions.\"\n  ],\n  \"confidence\": \"low\"\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 5.698,
+  "input_tokens": 2016,
+  "output_tokens": 229
+}

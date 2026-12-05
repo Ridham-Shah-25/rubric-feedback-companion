@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"criterion\": \"intellectual\",\n  \"suggested_band\": \"B\",\n  \"suggested_step\": 65,\n  \"strengths\": [\n    {\n      \"point\": \"The report demonstrates sound experimental design by selecting appropriate methods for testing, utilizing held-out test data from a lab study.\",\n      \"quote\": \"The 282 participant passwords were used as the test set, as none of them were seen during training.\"\n    }\n  ],\n  \"improvements\": [\n    {\n      \"point\": \"The evaluation lacks comprehensive metrics beyond accuracy, failing to report crucial measures like false negatives or recall for the positive class given the class imbalance implied.\",\n      \"quote\": \"The meter achieved an accuracy of 0.81, meaning that 81% of the passwords it flagged as weak were actually cracked.\"\n    }\n  ],\n  \"feed_forward_actions\": [\n    \"Include precision, recall, and F1-score alongside accuracy to provide a thorough evaluation of the model's performance on both weak and strong passwords.\"\n  ],\n  \"confidence\": \"high\"\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 1.457,
+  "input_tokens": 2307,
+  "output_tokens": 248
+}

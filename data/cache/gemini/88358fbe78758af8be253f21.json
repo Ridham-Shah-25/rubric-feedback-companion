@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"criterion\": \"professional\",\n  \"suggested_band\": \"B\",\n  \"suggested_step\": 65,\n  \"strengths\": [\n    {\n      \"point\": \"The report maintains an appropriate academic and professional style with a clear structure suitable for a technical evaluation.\",\n      \"quote\": \"This chapter evaluates the caching layer added to the course-booking REST API described in Chapter 4.\"\n    }\n  ],\n  \"improvements\": [\n    {\n      \"point\": \"The discussion lacks deep critical reflection on limitations such as benchmarking locally rather than under production conditions, falling slightly short of the higher bands.\",\n      \"quote\": \"To measure the effect of the cache, the API was benchmarked with a load of 50 requests sent from my laptop to a local copy of the API\"\n    }\n  ],\n  \"feed_forward_actions\": [\n    \"Include a reflective discussion on the limitations of benchmarking from a local laptop versus a distributed production environment.\"\n  ],\n  \"confidence\": \"medium\"\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 3.324,
+  "input_tokens": 2173,
+  "output_tokens": 230
+}

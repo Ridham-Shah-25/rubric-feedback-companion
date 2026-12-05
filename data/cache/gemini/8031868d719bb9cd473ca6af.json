@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"criterion\": \"professional\",\n  \"suggested_band\": \"B\",\n  \"suggested_step\": 65,\n  \"strengths\": [\n    {\n      \"point\": \"The report demonstrates a solid ethical awareness by documenting participant consent and permissions regarding email access.\",\n      \"quote\": \"Each participant gave informed consent and could withdraw at any time.\"\n    }\n  ],\n  \"improvements\": [\n    {\n      \"point\": \"The conclusion overgeneralises the evaluation findings by claiming the agent is ready for wider release despite testing with only three peers.\",\n      \"quote\": \"The agent is therefore ready to be released to the wider student population.\"\n    }\n  ],\n  \"feed_forward_actions\": [\n    \"Temper claims about readiness for deployment when they are based on a small sample size of three users.\"\n  ],\n  \"confidence\": \"medium\"\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 39.845,
+  "input_tokens": 2107,
+  "output_tokens": 199
+}

@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"criterion\": \"practical\",\n  \"suggested_band\": \"C\",\n  \"suggested_step\": 55,\n  \"strengths\": [\n    {\n      \"point\": \"The student implemented a functional Redis caching layer and designed a tag-based invalidation mechanism.\",\n      \"quote\": \"The caching layer sits between the API and the PostgreSQL database and uses Redis as an in-memory store.\"\n    }\n  ],\n  \"improvements\": [\n    {\n      \"point\": \"The benchmark methodology is limited, as testing was conducted with a small load of 50 requests from a single laptop rather than simulating realistic production concurrency.\",\n      \"quote\": \"the API was benchmarked with a load of 50 requests sent from my laptop to a local copy of the API, all for the same three endpoints\"\n    }\n  ],\n  \"feed_forward_actions\": [\n    \"Run benchmarks using a distributed load testing tool such as Locust or JMeter to simulate concurrent traffic reflecting the 1.5 million daily requests mentioned.\"\n  ],\n  \"confidence\": \"medium\"\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 3.527,
+  "input_tokens": 2139,
+  "output_tokens": 243
+}

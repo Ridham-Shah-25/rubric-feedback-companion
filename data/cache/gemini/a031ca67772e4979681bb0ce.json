@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"criterion\": \"intellectual\",\n  \"suggested_band\": \"B\",\n  \"suggested_step\": 65,\n  \"strengths\": [\n    {\n      \"point\": \"The project demonstrates a clear critical approach and selection of an appropriate methodology by employing retrieval-augmented generation to mitigate hallucination risks.\",\n      \"quote\": \"This reduces the risk of the model inventing policies that do not exist.\"\n    }\n  ],\n  \"improvements\": [\n    {\n      \"point\": \"The evaluation and discussion of alternative approaches to student support bots remain somewhat basic and could benefit from greater abstraction and critical depth.\",\n      \"quote\": \"A rule-based enquiry bot was also trialled at a UK college library in 2016 and answered around 60% of questions correctly.\"\n    }\n  ],\n  \"feed_forward_actions\": [\n    \"Expand the review of alternative approaches to compare the retrieval-augmented generation architecture more deeply against fine-tuning or traditional rule-based pipelines.\"\n  ],\n  \"confidence\": \"medium\"\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 1.111,
+  "input_tokens": 2292,
+  "output_tokens": 236
+}

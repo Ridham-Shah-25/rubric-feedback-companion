@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"criterion\": \"knowledge\",\n  \"suggested_band\": \"B\",\n  \"suggested_step\": 65,\n  \"strengths\": [\n    {\n      \"point\": \"The report demonstrates familiarity with relevant literature in the field, citing foundational principles such as Nielsen's usability heuristics.\",\n      \"quote\": \"Nielsen (1994) proposed ten usability heuristics for user interface design\"\n    },\n    {\n      \"point\": \"The literature review connects prior findings directly to the design decisions made in the project.\",\n      \"quote\": \"matches the problems with small icons and unlabelled buttons described in the literature\"\n    }\n  ],\n  \"improvements\": [\n    {\n      \"point\": \"The related work is merely summarised as a list of isolated findings rather than being critically analysed and synthesised to position the project.\",\n      \"quote\": \"Okafor and Lindqvist (2019) interviewed 22 households about their smart-home devices\"\n    }\n  ],\n  \"feed_forward_actions\": [\n    \"Synthesise the reviewed literature into thematic groupings rather than listing papers sequentially, and explicitly discuss how the limitations of prior work motivate your specific dashboard redesign.\"\n  ],\n  \"confidence\": \"medium\"\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 21.672,
+  "input_tokens": 2004,
+  "output_tokens": 280
+}

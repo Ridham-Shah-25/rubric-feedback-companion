@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"criterion\": \"intellectual\",\n  \"suggested_band\": \"C\",\n  \"suggested_step\": 55,\n  \"strengths\": [\n    {\n      \"point\": \"The student demonstrates practical implementation skills and addresses concurrency issues such as race conditions in reservations.\",\n      \"quote\": \"a Firestore transaction makes sure only the first one gets it and the second person sees a message saying it has already been taken\"\n    }\n  ],\n  \"improvements\": [\n    {\n      \"point\": \"The evaluation relies heavily on informal testing rather than a rigorous experimental design or structured metrics.\",\n      \"quote\": \"Testing was done by me clicking through all the screens on my own phone and my flatmate's phone, and everything worked fine\"\n    }\n  ],\n  \"feed_forward_actions\": [\n    \"Design a structured user evaluation protocol with predefined tasks rather than relying solely on informal walkthroughs.\"\n  ],\n  \"confidence\": \"high\"\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 2.623,
+  "input_tokens": 2265,
+  "output_tokens": 218
+}

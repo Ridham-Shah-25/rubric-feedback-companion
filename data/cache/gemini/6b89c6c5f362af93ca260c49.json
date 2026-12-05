@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"criterion\": \"professional\",\n  \"suggested_band\": \"B\",\n  \"suggested_step\": 65,\n  \"strengths\": [\n    {\n      \"point\": \"The report is written in a clear, formal academic style suitable for its audience.\",\n      \"quote\": \"Conversational agents have a long history in computer science.\"\n    }\n  ],\n    \"improvements\": [\n    {\n      \"point\": \"There is a lack of explicit discussion regarding ethical accountability, data protection, or user privacy concerning the handling of student questions.\",\n      \"quote\": \"Separate services handle user sessions, question logging, passage retrieval, prompt construction, calls to the language model, response formatting, feedback collection, analytics, administration, the nightly crawler and authentication.\"\n    }\n  ],\n  \"feed_forward_actions\": [\n    \"Add a dedicated ethics section discussing data protection, user consent, and storage of student questions.\"\n  ],\n  \"confidence\": \"low\"\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 1.165,
+  "input_tokens": 2165,
+  "output_tokens": 219
+}

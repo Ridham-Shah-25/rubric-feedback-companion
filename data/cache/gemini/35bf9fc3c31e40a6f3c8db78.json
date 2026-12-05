@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"priorities\": [\n    {\n      \"issue\": \"Your evaluation relies on a tiny and homogenous sample of three friends, which leads to overgeneralised conclusions about the tool's readiness for all graduates.\",\n      \"criterion\": \"intellectual\",\n      \"why_it_matters\": \"Claiming the tool benefits all graduates based on three friends overstates your findings and lacks the critical reflection needed for a strong conclusion.\",\n      \"action\": \"Rewrite your conclusion to explicitly discuss the limitations of your three-person sample and how it restricts the generalisability of your results.\"\n    },\n    {\n      \"issue\": \"The evaluation methodology lacks depth and does not discuss broader evaluation frameworks, literature, or statistical significance.\",\n      \"criterion\": \"knowledge\",\n      \"why_it_matters\": \"Connecting your methodology to established evaluation frameworks demonstrates a deeper academic understanding of human-AI interaction systems.\",\n      \"action\": \"Add a section reviewing relevant evaluation literature and frameworks to contextualise your testing approach.\"\n    }\n  ],\n  \"questions_for_supervisor\": [\n    \"Should I focus my revision on rewriting the conclusion to better reflect the limitations of my sample size, or is it feasible to run a quick additional test with a larger group?\",\n    \"Which evaluation frameworks or literature for human-AI interaction systems would be most appropriate to reference in my methodology section?\"\n  ]\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 1.499,
+  "input_tokens": 1096,
+  "output_tokens": 299
+}

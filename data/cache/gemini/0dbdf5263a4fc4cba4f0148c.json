@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"criterion\": \"intellectual\",\n  \"suggested_band\": \"C\",\n  \"suggested_step\": 55,\n  \"strengths\": [\n    {\n      \"point\": \"The student demonstrates a practical approach to handling concurrency issues through specific reservation logic.\",\n      \"quote\": \"When two people tap \\\"reserve\\\" on the same item at almost the same moment, a Firestore transaction makes sure only the first one gets it\"\n    }\n  ],\n  \"improvements\": [\n    {\n      \"point\": \"The evaluation relies on casual testing rather than a systematic methodology, lacking rigour.\",\n      \"quote\": \"Testing was done by me clicking through all the screens on my own phone and my flatmate's phone, and everything worked fine.\"\n    }\n  ],\n  \"feed_forward_actions\": [\n    \"Design a structured evaluation plan with defined test cases and performance metrics instead of informal click-through testing.\"\n  ],\n  \"confidence\": \"high\"\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 3.261,
+  "input_tokens": 2265,
+  "output_tokens": 221
+}

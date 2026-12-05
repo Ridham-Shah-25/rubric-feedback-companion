@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"criterion\": \"practical\",\n  \"suggested_band\": \"C\",\n  \"suggested_step\": 55,\n  \"strengths\": [\n    {\n      \"point\": \"The evaluation effectively details the practical implementation and testing of the tool with real users.\",\n      \"quote\": \"The agent was evaluated with three participants, all of whom were friends from my course who were applying for graduate roles at the time.\"\n    }\n  ],\n  \"improvements\": [\n    {\n      \"point\": \"The scope of the practical testing is very limited, involving only three participants, which restricts the depth of the data processing and interpretation.\",\n      \"quote\": \"The agent was evaluated with three participants, all of whom were friends from my course who were applying for graduate roles at the time.\"\n    }\n  ],\n  \"feed_forward_actions\": [\n    \"Expand user testing beyond a small group of three friends to a more diverse cohort of participants to better validate the software's practical effectiveness.\"\n  ],\n  \"confidence\": \"medium\"\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 1.194,
+  "input_tokens": 2073,
+  "output_tokens": 234
+}

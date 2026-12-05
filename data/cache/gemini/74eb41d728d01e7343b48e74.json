@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"criterion\": \"professional\",\n  \"suggested_band\": \"A\",\n  \"suggested_step\": 75,\n  \"strengths\": [\n    {\n      \"point\": \"The report demonstrates clear professional awareness regarding dataset limitations, privacy preservation, and the practical contexts of deploying models in banking.\",\n      \"quote\": \"Most features are principal components produced by the data provider to protect cardholder privacy, so the individual features cannot be interpreted directly\"\n    },\n    {\n      \"point\": \"There is a thorough and reflective discussion of operational limitations, showing insight into real-world application constraints.\",\n      \"quote\": \"Finally, the threshold was chosen to balance precision and recall equally, but in practice a bank would set it based on the relative cost of a missed fraud and a blocked genuine payment.\"\n    }\n  ],\n  \"improvements\": [\n    {\n      \"point\": \"Although limitations are discussed well, there is limited explicit mention of formal ethical codes or wider professional data governance beyond basic data anonymisation.\",\n      \"quote\": \"Most features are principal components produced by the data provider to protect cardholder privacy\"\n    }\n  ],\n  \"feed_forward_actions\": [\n    \"Explicitly discuss any relevant professional codes of conduct or ethical standards related to financial data analysis and automated decision-making.\"\n  ],\n  \"confidence\": \"high\"\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 1.453,
+  "input_tokens": 2265,
+  "output_tokens": 300
+}

@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"criterion\": \"professional\",\n  \"suggested_band\": \"B\",\n  \"suggested_step\": 65,\n  \"strengths\": [\n    {\n      \"point\": \"The report communicates technical design and evaluation results with a clear and professional structure appropriate for the discipline.\",\n      \"quote\": \"This chapter evaluates the caching layer added to the course-booking REST API described in Chapter 4.\"\n    }\n  ],\n  \"improvements\": [\n    {\n      \"point\": \"There is a lack of critical reflection regarding ethical, legal, or data protection considerations, such as handling student data.\",\n      \"quote\": \"Responses to GET requests are cached with a key built from the endpoint path, the query parameters and the user's role, so that students and staff never see each other's data.\"\n    }\n  ],\n  \"feed_forward_actions\": [\n    \"Include an explicit ethics and data protection subsection discussing compliance issues related to caching university booking records.\"\n  ],\n  \"confidence\": \"medium\"\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 5.597,
+  "input_tokens": 2173,
+  "output_tokens": 231
+}

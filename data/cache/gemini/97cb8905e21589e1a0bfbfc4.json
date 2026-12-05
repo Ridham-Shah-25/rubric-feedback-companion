@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"criterion\": \"intellectual\",\n  \"suggested_band\": \"B\",\n  \"suggested_step\": 65,\n  \"strengths\": [\n    {\n      \"point\": \"The method includes a well-designed empirical evaluation with participants comparing the original and redesigned interfaces using quantitative metrics.\",\n      \"quote\": \"Sixteen participants (aged 21 to 67) completed six tasks on both the original and the redesigned dashboard, in a counterbalanced order, while a screen-based eye tracker recorded their gaze.\"\n    }\n  ],\n  \"improvements\": [\n    {\n      \"point\": \"The literature review is largely descriptive and lists findings without deep critical evaluation or synthesis across the sources.\",\n      \"quote\": \"Nielsen (1994) proposed ten usability heuristics for user interface design, including visibility of system status, match between the system and the real world, and error prevention.\"\n    }\n  ],\n  \"feed_forward_actions\": [\n    \"Synthesize the literature review by grouping sources by thematic debates rather than summarizing them study by study.\"\n  ],\n  \"confidence\": \"medium\"\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 1.402,
+  "input_tokens": 2289,
+  "output_tokens": 252
+}

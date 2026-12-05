@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"criterion\": \"professional\",\n  \"suggested_band\": \"B\",\n  \"suggested_step\": 65,\n  \"strengths\": [\n    {\n      \"point\": \"The writing maintains a professional and clear academic style appropriate for a computer science project report.\",\n      \"quote\": \"The project redesigned the dashboard of an open-source smart-home app, which shows the status of lights, heating, door locks and cameras on a single screen.\"\n    }\n  ],\n  \"improvements\": [\n    {\n      \"point\": \"The report lacks explicit discussion of ethical, legal, or data-protection issues regarding the involvement of human participants in the eye-tracking study.\",\n      \"quote\": \"Sixteen participants (aged 21 to 67) completed six tasks on both the original and the redesigned dashboard, in a counterbalanced order, while a screen-based eye tracker recorded their gaze.\"\n    }\n  ],\n  \"feed_forward_actions\": [\n    \"Include a dedicated ethics statement detailing informed consent, data anonymisation, and participant data protection for the user evaluation.\"\n  ],\n  \"confidence\": \"medium\"\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 5.102,
+  "input_tokens": 2162,
+  "output_tokens": 255
+}

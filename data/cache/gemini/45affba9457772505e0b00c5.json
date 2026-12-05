@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"criterion\": \"professional\",\n  \"suggested_band\": \"C\",\n  \"suggested_step\": 55,\n  \"strengths\": [\n    {\n      \"point\": \"The report communicates implementation details clearly with an appropriate academic style.\",\n      \"quote\": \"When a page loads, the extension extracts 24 features from the URL and the page content.\"\n    }\n  ],\n  \"improvements\": [\n    {\n      \"point\": \"There is a notable lack of ethical consideration regarding data privacy, specifically regarding the collection of user emails and browsing history.\",\n      \"quote\": \"the extension sends every URL the user visits, together with a timestamp and the user's email address, to our server.\"\n    }\n  ],\n  \"feed_forward_actions\": [\n    \"Add a dedicated ethics and data protection subsection discussing GDPR compliance, user consent, and the handling of PII such as email addresses and browsing logs.\"\n  ],\n  \"confidence\": \"medium\"\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 1.022,
+  "input_tokens": 2165,
+  "output_tokens": 222
+}

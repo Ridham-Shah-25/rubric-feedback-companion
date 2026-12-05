@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"criterion\": \"intellectual\",\n  \"suggested_band\": \"C\",\n  \"suggested_step\": 55,\n  \"strengths\": [\n    {\n      \"point\": \"The evaluation clearly states its primary goal to measure the impact of the agent on time and effort.\",\n      \"quote\": \"The goal of the evaluation was to find out whether the agent reduces the time and effort job seekers spend keeping track of their applications.\"\n    }\n  ],\n  \"improvements\": [\n    {\n      \"point\": \"The conclusion overgeneralises the findings and claims the agent is ready for release based on a very small, non-representative sample of three friends.\",\n      \"quote\": \"These results clearly demonstrate that the agent saves job seekers significant time and would benefit all graduates applying for jobs.\"\n    }\n  ],\n  \"feed_forward_actions\": [\n    \"Acknowledge the limitations of the sample size of three participants in the conclusion rather than claiming general applicability to all graduates.\"\n  ],\n  \"confidence\": \"high\"\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 1.842,
+  "input_tokens": 2234,
+  "output_tokens": 233
+}

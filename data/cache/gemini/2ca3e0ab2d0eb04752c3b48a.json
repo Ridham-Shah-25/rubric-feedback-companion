@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"criterion\": \"knowledge\",\n  \"suggested_band\": \"A\",\n  \"suggested_step\": 75,\n  \"strengths\": [\n    {\n      \"point\": \"The report demonstrates detailed knowledge of relevant prior work by referencing seminal conversational agents and positioning the project against them.\",\n      \"quote\": \"The most relevant prior work is Weizenbaum's ELIZA (1966), which used simple pattern matching to imitate a psychotherapist, and the ALICE chatbot (Wallace, 2009)\"\n    },\n    {\n      \"point\": \"The author shows a strong grasp of specialist technical concepts by explaining the mechanics of retrieval-augmented generation in the context of the system architecture.\",\n      \"quote\": \"Rather than relying only on what the language model learned during training, each question is first used to search a collection of official university web pages, and the most relevant passages are inserted into the prompt.\"\n    }\n  ],\n  \"improvements\": [\n    {\n      \"point\": \"While the technical design is detailed, the literature review portion could engage more critically with the limitations of existing approaches rather than just summarising them.\",\n      \"quote\": \"Both systems showed that users are willing to engage with a machine through natural language, even when the underlying technique is very simple.\"\n    }\n  ],\n  \"feed_forward_actions\": [\n    \"Add a critical paragraph discussing the specific failure modes or limitations of rule-based AIML systems and how RAG directly addresses those limitations.\"\n  ],\n  \"confidence\": \"high\"\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 4.856,
+  "input_tokens": 2007,
+  "output_tokens": 342
+}

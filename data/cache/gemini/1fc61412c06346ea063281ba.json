@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"criterion\": \"intellectual\",\n  \"suggested_band\": \"A\",\n  \"suggested_step\": 75,\n  \"strengths\": [\n    {\n      \"point\": \"The evaluation uses a rigorously designed independent test set collected at a later date to ensure realistic generalisation.\",\n      \"quote\": \"A separate test set of 2,000 URLs (1,000 phishing and 1,000 legitimate) was collected two weeks later from the same sources, so that none of the test URLs were seen during training and the test set includes phishing pages created after the model was trained.\"\n    }\n  ],\n  \"improvements\": [\n    {\n      \"point\": \"The discussion of false positives relies on qualitative speculation rather than a systematic analysis of the contradictory data.\",\n      \"quote\": \"Most of the false positives were login pages for small companies that host their sign-in form on a separate domain.\"\n    }\n  ],\n  \"feed_forward_actions\": [\n    \"Perform a quantitative breakdown of the false positives to identify specific feature patterns causing legitimate pages to be flagged.\"\n  ],\n  \"confidence\": \"medium\"\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 1.285,
+  "input_tokens": 2292,
+  "output_tokens": 259
+}

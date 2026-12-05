@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"criterion\": \"intellectual\",\n  \"suggested_band\": \"B\",\n  \"suggested_step\": 65,\n  \"strengths\": [\n    {\n      \"point\": \"The report demonstrates a clear methodological approach by detailing the RAG architecture and its specific fallback behavior to handle missing information.\",\n      \"quote\": \"The model is instructed to answer only from those passages and to say \\\"I don't know, please contact the Student Services Centre\\\" when the answer is not present.\"\n    }\n  ],\n  \"improvements\": [\n    {\n      \"point\": \"The evaluation of alternative approaches or justification of design choices lacks deep critical analysis in this section.\",\n      \"quote\": \"Both systems showed that users are willing to engage with a machine through natural language, even when the underlying technique is very simple.\"\n    }\n  ],\n  \"feed_forward_actions\": [\n    \"Add explicit justification for why retrieval-augmented generation was chosen over fine-tuning or traditional rule-based methods for this specific application.\"\n  ],\n  \"confidence\": \"medium\"\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 1.612,
+  "input_tokens": 2292,
+  "output_tokens": 240
+}

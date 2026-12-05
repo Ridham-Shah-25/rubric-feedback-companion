@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"criterion\": \"practical\",\n  \"suggested_band\": \"A\",\n  \"suggested_step\": 75,\n  \"strengths\": [\n    {\n      \"point\": \"The project demonstrates a sophisticated software architecture using microservices deployed on Kubernetes, showing advanced technical design and implementation skills.\",\n      \"quote\": \"The system is deployed as eleven microservices on a Kubernetes cluster, each with its own PostgreSQL database.\"\n    },\n    {\n      \"point\": \"The application employs an advanced retrieval-augmented generation approach to process data and safely ground the language model's responses.\",\n      \"quote\": \"Rather than relying only on what the language model learned during training, each question is first used to search a collection of official university web pages, and the most relevant passages are inserted into the prompt.\"\n    }\n  ],\n  \"improvements\": [\n    {\n      \"point\": \"While the architecture is detailed, the excerpt lacks discussion of testing strategies or results to verify the implementation's correctness.\",\n      \"quote\": \"The system is deployed as eleven microservices on a Kubernetes cluster, each with its own PostgreSQL database.\"\n    }\n  ],\n  \"feed_forward_actions\": [\n    \"Add a dedicated section detailing the unit and integration testing frameworks used across the microservices, including coverage reports.\"\n  ],\n  \"confidence\": \"medium\"\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 1.437,
+  "input_tokens": 2131,
+  "output_tokens": 299
+}

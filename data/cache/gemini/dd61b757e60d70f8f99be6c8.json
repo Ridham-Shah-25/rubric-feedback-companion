@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"criterion\": \"intellectual\",\n  \"suggested_band\": \"B\",\n  \"suggested_step\": 65,\n  \"strengths\": [\n    {\n      \"point\": \"The method includes a well-designed empirical evaluation with quantitative metrics to compare the original and redesigned systems.\",\n      \"quote\": \"For each task we measured completion time, the number of fixations before the first click on the correct control, and whether the task was completed correctly.\"\n    }\n  ],\n  \"improvements\": [\n    {\n      \"point\": \"The literature review is primarily descriptive and lists findings without offering a deeper synthesis or critical evaluation.\",\n      \"quote\": \"Brennan (2023) found that users of smart-home apps often turned off notifications because they received too many.\"\n    }\n  ],\n  \"feed_forward_actions\": [\n    \"Synthesize the literature review by grouping sources by thematic debates rather than summarizing them study by study.\"\n  ],\n  \"confidence\": \"medium\"\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 1.15,
+  "input_tokens": 2289,
+  "output_tokens": 227
+}

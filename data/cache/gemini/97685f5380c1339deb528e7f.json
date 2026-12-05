@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"criterion\": \"practical\",\n  \"suggested_band\": \"B\",\n  \"suggested_step\": 65,\n  \"strengths\": [\n    {\n      \"point\": \"The caching design incorporates a sensible key-generation strategy and time-to-live mechanism to handle data correctly.\",\n      \"quote\": \"Responses to GET requests are cached with a key built from the endpoint path, the query parameters and the user's role, so that students and staff never see each other's data.\"\n    }\n  ],\n  \"improvements\": [\n    {\n      \"point\": \"The benchmarking setup relies on a very small local load that may not fully reflect concurrent production traffic.\",\n      \"quote\": \"To measure the effect of the cache, the API was benchmarked with a load of 50 requests sent from my laptop to a local copy of the API, all for the same three endpoints\"\n    }\n  ],\n  \"feed_forward_actions\": [\n    \"Run benchmarks using a distributed load testing tool such as Locust or JMeter against a staged environment rather than a local laptop copy to better simulate production traffic.\"\n  ],\n  \"confidence\": \"high\"\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 1.764,
+  "input_tokens": 2139,
+  "output_tokens": 262
+}

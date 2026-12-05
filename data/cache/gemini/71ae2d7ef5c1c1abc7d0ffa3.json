@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"criterion\": \"knowledge\",\n  \"suggested_band\": \"B\",\n  \"suggested_step\": 65,\n  \"strengths\": [\n    {\n      \"point\": \"The work demonstrates a clear understanding of specialist technical concepts by detailing specific feature extraction methods for phishing detection.\",\n      \"quote\": \"URL features include the length of the URL, the number of subdomains, whether the domain contains an IP address, and whether it contains brand names that do not match the registered domain\"\n    },\n    {\n      \"point\": \"Appropriate machine learning terminology and concepts are applied to explain the model's architecture and performance metrics.\",\n      \"quote\": \"The features are passed to a gradient-boosted decision tree model that runs locally inside the extension, so that a decision can be made in under 50 milliseconds without waiting for a server.\"\n    }\n  ],\n  \"improvements\": [\n    {\n      \"point\": \"The report describes implementation and evaluation details but lacks engagement with relevant academic literature or specialist reading to contextualise the approach.\",\n      \"quote\": \"PhishGuard is a browser extension for Chrome and Firefox that warns users before they enter details on a phishing page.\"\n    }\n  ],\n  \"feed_forward_actions\": [\n    \"Integrate citations and discussion of existing academic literature on machine learning-based phishing detection to demonstrate specialist reading.\"\n  ],\n  \"confidence\": \"low\"\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 4.318,
+  "input_tokens": 2007,
+  "output_tokens": 314
+}

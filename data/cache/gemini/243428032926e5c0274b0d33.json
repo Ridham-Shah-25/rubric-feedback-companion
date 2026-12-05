@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"criterion\": \"professional\",\n  \"suggested_band\": \"A\",\n  \"suggested_step\": 75,\n  \"strengths\": [\n    {\n      \"point\": \"The report demonstrates a well-developed sense of ethical accountability by clearly detailing the approval process and data handling procedures for human participant data.\",\n      \"quote\": \"To avoid using real leaked passwords, data was collected in a lab study approved by the departmental ethics committee.\"\n    }\n  ],\n  \"improvements\": [\n    {\n      \"point\": \"While the limitations of the model are noted, the reflection on performance could be extended to explicitly outline personal professional development or limitations in the methodological design.\",\n      \"quote\": \"It struggled with passphrases made of several unrelated words, often rating them as weaker than they really are, because individual dictionary words appear frequently in the training data.\"\n    }\n  ],\n  \"feed_forward_actions\": [\n    \"Include a dedicated subsection reflecting on the broader ethical implications and potential dual-use risks of deploying password-strength estimation tools.\"\n  ],\n  \"confidence\": \"high\"\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 10.023,
+  "input_tokens": 2180,
+  "output_tokens": 246
+}

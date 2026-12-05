@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"criterion\": \"professional\",\n  \"suggested_band\": \"B\",\n  \"suggested_step\": 65,\n  \"strengths\": [\n    {\n      \"point\": \"The report maintains an appropriate, professional academic style and clear structure when presenting literature and methodology.\",\n      \"quote\": \"Nielsen (1994) proposed ten usability heuristics for user interface design\"\n    }\n  ],\n  \"improvements\": [\n    {\n      \"point\": \"The excerpt lacks explicit discussion of ethical accountability, such as informed consent procedures or data protection for the sixteen participants.\",\n      \"quote\": \"Sixteen participants (aged 21 to 67) completed six tasks on both the original and the redesigned dashboard\"\n    }\n  ],\n  \"feed_forward_actions\": [\n    \"Add a dedicated subsection on ethical considerations detailing participant consent and data handling procedures.\"\n  ],\n  \"confidence\": \"low\"\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 1.556,
+  "input_tokens": 2162,
+  "output_tokens": 210
+}

@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"criterion\": \"practical\",\n  \"suggested_band\": \"B\",\n  \"suggested_step\": 65,\n  \"strengths\": [\n    {\n      \"point\": \"The student demonstrates effective use of advanced computational tools by selecting appropriate frameworks like React Native and Firebase to build a functional cross-platform application.\",\n      \"quote\": \"I used React Native for the front end because I wanted it to work on both Android and iPhone without writing everything twice, and Firebase for the back end\"\n    },\n    {\n      \"point\": \"The implementation includes sophisticated features such as transactions to handle concurrent user requests effectively.\",\n      \"quote\": \"When two people tap reserve on the same item at almost the same moment, a Firestore transaction makes sure only the first one gets it\"\n    }\n  ],\n  \"improvements\": [\n    {\n      \"point\": \"Testing is largely informal and lacks structured unit or integration tests, relying instead on manual clicking.\",\n      \"quote\": \"Testing was done by me clicking through all the screens on my own phone and my flatmate's phone, and everything worked fine.\"\n    }\n  ],\n  \"feed_forward_actions\": [\n    \"Add automated unit tests for key backend logic like the Cloud Functions and reservation transactions using Jest or a similar testing framework.\"\n  ],\n  \"confidence\": \"high\"\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 1.241,
+  "input_tokens": 2104,
+  "output_tokens": 299
+}

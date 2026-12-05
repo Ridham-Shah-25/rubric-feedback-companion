@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"criterion\": \"practical\",\n  \"suggested_band\": \"A\",\n  \"suggested_step\": 75,\n  \"strengths\": [\n    {\n      \"point\": \"The project demonstrates a clear and practical implementation of design improvements based on user needs.\",\n      \"quote\": \"In the redesign, devices are grouped by room, the most frequently used controls are made larger, every button has a text label, and the heating tile shows the current temperature and the next scheduled change.\"\n    },\n    {\n      \"point\": \"Complex data and metrics from the user evaluation are effectively processed and interpreted to demonstrate the effectiveness of the tool.\",\n      \"quote\": \"Participants completed tasks 23% faster with the redesigned dashboard (mean 41 seconds compared with 53 seconds), needed fewer fixations before finding the correct control (mean 4.2 compared with 7.9), and made fewer errors (5 errors compared with 14 across all participants).\"\n    }\n  ],\n  \"improvements\": [\n    {\n      \"point\": \"The excerpt lacks detail on the computational tools and technologies used to build and evaluate the software prototype.\",\n      \"quote\": \"Eye-tracking was chosen as the sole evaluation method.\"\n    }\n  ],\n  \"feed_forward_actions\": [\n    \"Include a specific section detailing the software development stack, computational tools, and technologies used to implement the dashboard redesign.\"\n  ],\n  \"confidence\": \"medium\"\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 2.051,
+  "input_tokens": 2128,
+  "output_tokens": 323
+}

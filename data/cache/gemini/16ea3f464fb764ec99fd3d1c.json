@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"criterion\": \"professional\",\n  \"suggested_band\": \"A\",\n  \"suggested_step\": 75,\n  \"strengths\": [\n    {\n      \"point\": \"The report demonstrates a well-developed sense of ethical accountability, clearly detailing approval and data handling protocols.\",\n      \"quote\": \"data was collected in a lab study approved by the departmental ethics committee.\"\n    },\n    {\n      \"point\": \"The communication of methodology and results is structured, clear, and maintains an appropriate academic style.\",\n      \"quote\": \"The meter achieved an accuracy of 0.81, meaning that 81% of the passwords it flagged as weak were actually cracked.\"\n    }\n  ],\n  \"improvements\": [\n    {\n      \"point\": \"While limitations are discussed, the reflection on future work is somewhat brief and could provide a more detailed critical evaluation of performance.\",\n      \"quote\": \"Future work will test the meter with a larger and more diverse group of participants.\"\n    }\n  ],\n  \"feed_forward_actions\": [\n    \"Expand the future work section to include a more in-depth critical reflection on why the model struggled with multi-word passphrases.\"\n  ],\n  \"confidence\": \"high\"\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 1.4,
+  "input_tokens": 2180,
+  "output_tokens": 279
+}
