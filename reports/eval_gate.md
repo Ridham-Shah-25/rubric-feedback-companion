@@ -78,39 +78,65 @@ Gates: ✅ met · ❌ not met. Cost: Gemini free tier and local Ollama, so £0.
 ## Interpretation
 
 <!--
-YOUR SECTION. Write in your own words; replace every TODO.
-This file is pulled into eval_gate.md each time you run:
+DRAFT by Claude from the results — edit until it sounds like you.
+Pulled into eval_gate.md each time you run:
     .venv/bin/python scripts/run_eval.py --report-only
-Aim for ~250-400 words. The facts below each heading are reminders from the
-results, not text to copy.
 -->
 
 ### Headline
 
-TODO: one or two sentences: the single most important result.
-<!-- facts: Gemini 58% recall vs 70% target; grounding 97%; valid 100%; Ollama 32% recall, 91% grounding -->
+The tool is reliable at the mechanics but not yet at judgement. Every reply
+from both models was in the right format, and 97% of Gemini's quotes were real,
+but even the better model caught only 58% of the planted weaknesses, below my
+70% target.
 
 ### What worked
 
-TODO
-<!-- facts: 100% schema-valid after retry for both; Gemini grounding 97% (314 quotes); Gemini gives the strong control excerpt a higher mean step (75) than flawed excerpts (63); band consistency 82% across 3 runs; Student Coach always valid -->
+- **Structured output and the retry.** After at most one retry, 100% of replies
+  matched the required format for both models, so the app never had to show a
+  broken result.
+- **Quote grounding.** 97% of Gemini's 314 quotes appeared word for word in the
+  excerpt. The grounding check caught the rest and flags them to the marker.
+- **Telling strong work from weak.** Gemini gave the strong control excerpt a
+  higher average mark (75) than the excerpts with planted flaws (63), and gave
+  the same band in 82% of repeated runs.
 
 ### What didn't
 
-TODO
-<!-- facts: Gemini missed 8/19, mostly methodology/evaluation flaws (I2 no baseline, I3 training-data evaluation, K3 accuracy vs precision, both I5 unjustified method, P2 over-engineering, G1 no limitations, 07 P1 untested claim); flawed evidence praised as a strength 7 times (Gemini) / 15 (Ollama); confident but wrong on excerpt 05; Coach mentioned marks in 1 (Gemini) / 2 (Ollama) plans; automatic keyword recall overstated results (89% -> 58%), so manual checking was essential. See reports/observations.md -->
+- **Methodology flaws were missed.** Of the 8 weaknesses Gemini missed, most
+  were about evaluation and method: no baseline for a headline result, testing
+  on the training data, calling precision "accuracy", and choosing a method
+  without justifying it. These are among the most important flaws in a CS
+  project.
+- **Real quotes, wrong judgement.** Seven times (15 for Ollama), the model
+  quoted the flawed sentence as a *strength*. On the password excerpt it praised
+  the mislabelled "accuracy" figure with high confidence.
+- **Marks slipped into the Student Coach** in 1 plan (Gemini) and 2 (Ollama),
+  despite a rule against it.
+- **Automatic scoring overstated recall** (89% before my manual check, 58%
+  after), so a human check of the evaluation itself was essential.
 
 ### Cloud vs local
 
-TODO
-<!-- facts: Gemini 4 s/criterion vs Ollama 30 s; Ollama grounding 91% (fails gate); Ollama recall 32% with generic rubric-echo comments; control-vs-flawed step gap 12 (Gemini) vs 6 (Ollama); both free -->
+Gemini was better on every quality measure and about seven times faster (4 s
+vs 30 s per criterion). The local model failed the grounding target (91%),
+caught only 32% of weaknesses, and its comments often repeated generic rubric
+wording. Its advantage is privacy: no student text leaves the machine. For a
+real deployment that trade-off would need a decision from the university.
 
 ### What this means for the design
 
-TODO
-<!-- e.g. why a verified quote is not a verified judgement; why the marker must stay in control; what that implies for how staff should use the tool -->
+A verified quote proves the evidence exists, not that the judgement is right.
+That is why the app only drafts: the marker chooses every band and the final
+mark, edits the text, and accepts each criterion. Rules the model must never
+break, such as not mentioning marks, should be enforced by code checks, as
+grounding is, rather than relying on the prompt alone.
 
 ### What I would change next
 
-TODO
-<!-- e.g. prompt rules targeting the missed methodology flaws (explicitly check for baseline, held-out data, metric naming, justification of method); a second "critic" pass; larger and human-written evaluation set; more runs for Ollama -->
+1. Add explicit prompt rules for the missed flaws: check for a baseline,
+   held-out test data, correct metric names and a justified method.
+2. Add a code check that rejects Student Coach plans mentioning marks.
+3. Try a second "critic" pass that reviews the draft for missed flaws.
+4. Test on a larger set of excerpts written by humans, since mine were
+   AI-generated to a plan.
