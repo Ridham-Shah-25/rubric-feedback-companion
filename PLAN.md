@@ -41,22 +41,22 @@ excerpt.txt ────────┘   (prompts/*.yaml)          │
 |---|---|---|
 | `data/rubric_sample.yaml` | 4 criteria × 6 bands, verbatim from King's Generic Marking Criteria (Level 7), plus CS notes | ✅ |
 | `data/feedback_template.yaml` | Based on Marking Framework Appendix C | ✅ |
-| `data/weakness_plan.md` | Which weaknesses are planted in which excerpt | ⬜ |
-| `data/excerpts/` | 10 synthetic excerpts (300–500 words) | ⬜ |
-| `data/ground_truth.json` | Planted weaknesses per excerpt (answer key for the eval) | ⬜ |
-| `data/cache/` | Saved model outputs for the public demo | ⬜ |
-| `prompts/staff_criterion.yaml` | Prompt: draft feedback for one criterion | ⬜ |
-| `prompts/student_coach.yaml` | Prompt: feedback → action plan | ⬜ |
+| `data/weakness_plan.md` | Which weaknesses are planted in which excerpt | ✅ |
+| `data/excerpts/` | 10 synthetic excerpts (300–500 words) | ✅ |
+| `data/ground_truth.json` | Planted weaknesses per excerpt (answer key for the eval) | ✅ |
+| `data/cache/` | Saved model outputs for the public demo | ✅ |
+| `prompts/staff_criterion.yaml` | Prompt: draft feedback for one criterion | ✅ |
+| `prompts/student_coach.yaml` | Prompt: feedback → action plan | ✅ |
 | `src/rfc/rubric.py` | Load + validate rubric/template | ✅ |
-| `src/rfc/schemas.py` | Pydantic output models | ⬜ |
-| `src/rfc/prompts.py` | Render prompt templates | ⬜ |
-| `src/rfc/providers.py` | Gemini, Ollama, Cached behind one interface | ⬜ |
-| `src/rfc/grounding.py` | Verbatim quote check | ⬜ |
-| `src/rfc/pipeline.py` | generate → validate → retry → grounding | ⬜ |
-| `src/rfc/evaluate.py` | Metrics + gate report writer | ⬜ |
-| `app/streamlit_app.py` | Two-tab Streamlit app | ⬜ |
-| `scripts/run_eval.py` | Runs the evaluation → `reports/eval_gate.md` | ⬜ |
-| `tests/` | pytest | 🟡 |
+| `src/rfc/schemas.py` | Pydantic output models | ✅ |
+| `src/rfc/prompts.py` | Render prompt templates | ✅ |
+| `src/rfc/providers.py` | Gemini, Ollama, Cached behind one interface | ✅ |
+| `src/rfc/grounding.py` | Verbatim quote check | ✅ |
+| `src/rfc/pipeline.py` | generate → validate → retry → grounding | ✅ |
+| `src/rfc/evaluate.py` | Metrics + gate report writer | ✅ |
+| `app/streamlit_app.py` | Two-tab Streamlit app | ✅ |
+| `scripts/run_eval.py` | Runs the evaluation → `reports/eval_gate.md` | ✅ |
+| `tests/` | pytest | ✅ |
 
 ## Rubric
 
@@ -106,13 +106,13 @@ never the grounding check or the report.
 
 ## Phases and owners
 
-See `WORKPLAN.md` (private working file).
+All phases complete except deployment. See the README for results.
 
 ## Done when
 
 - [ ] Live Streamlit link works in cached mode, with both tabs
-- [ ] `pytest` passes in CI
-- [ ] `reports/eval_gate.md` committed, with the provider comparison
+- [x] `pytest` passes in CI
+- [x] `reports/eval_gate.md` committed, with the provider comparison
 - [ ] README covers aim, design, prompts, results, limitations, synthetic data
-- [ ] No API keys in the repo
+- [x] No API keys in the repo
 - [ ] Every file can be explained without looking

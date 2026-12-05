@@ -67,8 +67,8 @@ Legend: ✅ done · ⬜ to do · 👉 next up
 
 | Status | Owner | Task | Time | Why it's mine / notes |
 |---|---|---|---|---|
-| ⬜ | Claude | README (aim, design, prompts, layout, running locally), CI check, secrets audit | — | |
-| ⬜ | **Me** | Write README **Limitations** in my own words (Claude suggests points, e.g. synthetic data written by an AI) | 20 min | |
+| ✅ | Claude | README (aim, design, prompts, layout, running locally), CI check, secrets audit | — | Audit clean; commit email is personal (decide) |
+| 👉 | **Me** | Write README **Limitations** in my own words (Claude suggests points, e.g. synthetic data written by an AI) | 20 min | |
 | ⬜ | **Me** | Deploy to Streamlit Community Cloud (cached mode), add screenshots | 30 min | My account |
 | ⬜ | **Me** | **Delete this file**, make repo public, pin it next to T20_Win_Probability_Model | 5 min | |
 
