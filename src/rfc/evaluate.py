@@ -308,17 +308,12 @@ def write_report(summary: dict, ground_truth: dict, path: Path, meta: dict) -> s
         "",
         "## Interpretation",
         "",
-        "_Written by hand after checking the recall rows. Suggested structure:_",
-        "",
-        "1. **Headline:** the one-sentence result.",
-        "2. **What worked:** e.g. format and grounding.",
-        "3. **What didn't:** missed weaknesses, praised flaws, overconfidence; link to `reports/observations.md`.",
-        "4. **Cloud vs local:** quality, speed and consistency trade-off.",
-        "5. **What I changed / would change next:** prompt tuning and its effect.",
-        "",
-        "TODO",
-        "",
     ]
+    interp = Path(path).parent / "interpretation.md"
+    if interp.exists():
+        lines += [interp.read_text(encoding="utf-8").strip(), ""]
+    else:
+        lines += ["_Not written yet: add `reports/interpretation.md` and rebuild with `--report-only`._", ""]
     text = "\n".join(lines)
     Path(path).write_text(text, encoding="utf-8")
     return text

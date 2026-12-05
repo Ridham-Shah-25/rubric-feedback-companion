@@ -98,6 +98,7 @@ def test_summary_and_report(tmp_path):
     report = ev.write_report({"fake": s}, gt, tmp_path / "gate.md", {"date": "d", "excerpts": "01, 10", "runs": "2"})
     assert "| Quote grounding | ≥ 95% | 90% ❌" in report
     assert "## Interpretation" in report
+    assert "Not written yet" in report
 
 
 def test_review_merge_keeps_manual_verdicts(tmp_path):
