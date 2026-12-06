@@ -134,20 +134,20 @@ python scripts/run_eval.py --report-only                        # rebuild the re
 
 ## Limitations
 
-<!--
-YOUR SECTION: write in your own words. Points worth covering:
-- Excerpts are synthetic and were written by an AI model to my weakness plan:
-  they may be easier or more uniform than real student work, and the evaluated
-  model may share the writer's style.
-- Only 10 excerpts and 19 weaknesses: percentages move a lot with one result.
-- The model sees a 300-500 word excerpt, not a whole report.
-- Recall was judged by me (one person), not by experienced markers.
-- Rubric adapted from generic criteria, not a real CS project rubric.
-- Free-tier Gemini: availability and model versions change; results may not reproduce exactly.
-- Not tested with real staff or students.
--->
-
-_TODO_
+- **Synthetic data only.** The 10 excerpts were written by an AI model (Claude) to my
+  weakness plan, not by students. They may be cleaner and more uniform than real work,
+  and the planted flaws may be easier to spot than real ones. The tool has not been
+  tested on real student reports.
+- **Small evaluation.** 10 excerpts and 19 weaknesses, so one result moves the
+  percentages a lot.
+- **Excerpts, not whole reports.** The model sees 300–500 words; real marking judges
+  the full project.
+- **One reviewer.** Whether a weakness was caught was judged by me, not by
+  experienced markers.
+- **Adapted rubric.** Based on King's generic Level 7 criteria, not a rubric from the
+  KCL Computer Science department.
+- **Free-tier models change.** Gemini model versions and availability change, so
+  results may not reproduce exactly.
 
 ## Data
 
