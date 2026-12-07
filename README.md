@@ -4,7 +4,7 @@ A prototype AI feedback assistant for MSc Computer Science project reports.
 It drafts rubric-based feedback that a marker edits and approves, and turns
 the approved feedback into an action plan for the student.
 
-> **Live demo:** _TBD_ (runs on saved model responses, so no live API calls are made)
+> **Live demo:** [rubric-feedback-companion.streamlit.app](https://rubric-feedback-companion.streamlit.app/) (runs on saved model responses, so no live API calls are made)
 >
 > All excerpts are **synthetic**. The rubric is adapted from King's College London's
 > public [Generic Marking Criteria](https://www.kcl.ac.uk/assets/policyzone/assessment/college-marking-framework.pdf)

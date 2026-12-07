@@ -110,7 +110,7 @@ All phases complete except deployment. See the README for results.
 
 ## Done when
 
-- [ ] Live Streamlit link works in cached mode, with both tabs
+- [x] Live Streamlit link works in cached mode, with both tabs
 - [x] `pytest` passes in CI
 - [x] `reports/eval_gate.md` committed, with the provider comparison
 - [ ] README covers aim, design, prompts, results, limitations, synthetic data
