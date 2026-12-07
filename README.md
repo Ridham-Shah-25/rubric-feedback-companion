@@ -23,6 +23,14 @@ would we know whether it is any good?
 | **Staff Companion** | Marker | For each of the 4 rubric criteria, the AI suggests a band and step, lists strengths and improvements (each backed by a quote from the student's text) and next steps. The marker edits the text, chooses the band and the final mark, accepts each criterion, and exports the feedback (layout based on the KCL marking template). **The AI never sets the mark.** |
 | **Student Coach** | Student | Turns the *marker-approved* feedback into up to 5 prioritised actions and questions to take to their supervisor. It never mentions marks. |
 
+**Staff Companion:** the AI's suggested band, the evidence it cited (✅ = quote found in the excerpt) and editable feedback.
+
+![Staff Companion](docs/screenshots/staff_companion.png)
+
+**Student Coach:** the accepted feedback turned into prioritised actions.
+
+![Student Coach](docs/screenshots/student_coach.png)
+
 ## How it works
 
 ```
@@ -111,6 +119,7 @@ data/                     rubric, template, 10 excerpts, ground_truth.json, cach
 scripts/                  run_excerpt.py (one excerpt), run_eval.py (full evaluation)
 reports/                  eval_gate.md, recall_review.csv, interpretation.md, observations.md
 tests/                    pytest, including a headless click-through of the app
+docs/screenshots/         images used in this README
 ```
 
 ## Running locally

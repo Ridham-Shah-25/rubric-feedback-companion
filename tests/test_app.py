@@ -25,7 +25,8 @@ def app(monkeypatch):
 
 def test_loads_in_demo_mode_with_only_cached_provider(app):
     assert app.title[0].value == "Rubric Feedback Companion"
-    assert app.sidebar.selectbox[0].options == ["Demo (saved responses)"]
+    assert len(app.sidebar.selectbox) == 0  # no model choice in the public demo
+    assert any("saved responses" in m.value for m in app.sidebar.markdown)
     assert any("Draft feedback" in i.value for i in app.info)
 
 

@@ -67,17 +67,22 @@ def band_label(band_id: str) -> str:
 # ---------- sidebar --------------------------------------------------------------
 
 with st.sidebar:
-    st.header("Settings")
-    providers = ["cached", "gemini", "ollama"] if ALLOW_LIVE else ["cached"]
-    provider_name = st.selectbox(
-        "Model",
-        providers,
-        format_func=lambda p: {"cached": "Demo (saved responses)", "gemini": "Gemini (cloud)",
-                               "ollama": "Ollama (local)"}[p],
-        help="The public demo replays saved model responses so no live API calls are made.",
-    )
-    if not ALLOW_LIVE:
-        st.caption("Live models are disabled in this demo. Run locally with `ALLOW_LIVE=1` to use them.")
+    if ALLOW_LIVE:
+        st.header("Settings")
+        provider_name = st.selectbox(
+            "Model",
+            ["cached", "gemini", "ollama"],
+            format_func=lambda p: {"cached": "Demo (saved responses)", "gemini": "Gemini (cloud)",
+                                   "ollama": "Ollama (local)"}[p],
+        )
+    else:
+        provider_name = "cached"
+        st.header("Demo mode")
+        st.markdown(
+            "This demo replays **saved responses** from Gemini (`gemini-3.5-flash-lite`), "
+            "so no live AI calls are made. Running it locally lets you use Gemini or a local "
+            "Ollama model live (see the README)."
+        )
 
     st.divider()
     st.markdown(
