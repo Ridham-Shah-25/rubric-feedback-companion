@@ -1,0 +1,8 @@
+{
+  "text": "{\"priorities\":[{\"issue\":\"Your literature review currently lists findings study by study instead of critically evaluating and synthesizing them.\",\"criterion\":\"intellectual\",\"why_it_matters\":\"Synthesizing sources by thematic debates shows a deeper level of critical analysis rather than just summary.\",\"action\":\"Group your literature review sources into key thematic debates and rewrite the section to compare their findings against each other.\"}],\"questions_for_supervisor\":[\"Can you help me identify the main thematic debates to restructure my literature review around, rather than discussing each paper individually?\"]}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 1.148,
+  "input_tokens": 591,
+  "output_tokens": 111
+}

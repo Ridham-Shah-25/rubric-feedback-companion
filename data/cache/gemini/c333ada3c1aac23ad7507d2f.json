@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"priorities\": [\n    {\n      \"issue\": \"Your evaluation relies only on basic accuracy metrics for the test set without deeper statistical validation.\",\n      \"criterion\": \"practical\",\n      \"why_it_matters\": \"Adding precision, recall, and F1-score will provide a much more thorough evaluation of how well your password meter actually performs.\",\n      \"action\": \"Calculate and include precision, recall, and F1-score metrics alongside your currently reported accuracy for the test set.\"\n    },\n    {\n      \"issue\": \"There is limited engagement with academic literature or prior research regarding neural password meters to ground your approach.\",\n      \"criterion\": \"knowledge\",\n      \"why_it_matters\": \"Grounding your project in existing research shows a stronger understanding of the field and contextualises your LSTM-based approach.\",\n      \"action\": \"Write and add a related work section that discusses academic literature on neural password strength meters and prior work using LSTMs for guessing probability.\"\n    }\n  ],\n  \"questions_for_supervisor\": [\n    \"Should I include precision, recall, and F1-score for each password category in the test set, or just report the macro averages?\",\n    \"Can you recommend specific key papers on neural password meters that I should cite in my new related work section?\"\n  ]\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 1.43,
+  "input_tokens": 805,
+  "output_tokens": 290
+}

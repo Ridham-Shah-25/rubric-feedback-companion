@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"priorities\": [\n    {\n      \"issue\": \"Your conclusion overstates how ready your tool is and how generalisable your results are, given that you only tested it on three friends.\",\n      \"criterion\": \"professional\",\n      \"why_it_matters\": \"Addressing your limitations directly shows critical reflection and prevents your conclusions from making unsupported claims.\",\n      \"action\": \"Rewrite your conclusion section to explicitly discuss the constraints of using a three-person evaluation with friends rather than a representative sample.\"\n    }\n  ],\n  \"questions_for_supervisor\": [\n    \"How should I frame the limitations section in my conclusion to properly address the small sample size of three participants?\"\n  ]\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 1.265,
+  "input_tokens": 579,
+  "output_tokens": 154
+}

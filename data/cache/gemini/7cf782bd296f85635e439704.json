@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"priorities\": [\n    {\n      \"issue\": \"Your report lacks engagement with academic literature and prior research on neural password meters.\",\n      \"criterion\": \"knowledge\",\n      \"why_it_matters\": \"Grounding your approach in existing research shows a deeper understanding of the field and contextualises your design choices.\",\n      \"action\": \"Write a related work section that discusses academic literature on neural password strength meters and prior work using LSTMs for guessing probability.\"\n    },\n    {\n      \"issue\": \"The reflection on performance does not fully explore personal professional development or methodological limitations.\",\n      \"criterion\": \"professional\",\n      \"why_it_matters\": \"Extending your reflection demonstrates higher-level professional awareness of the broader context and limitations of your work.\",\n      \"action\": \"Add a dedicated subsection reflecting on the broader ethical implications and potential dual-use risks of deploying your password-strength estimation tools.\"\n    }\n  ],\n  \"questions_for_supervisor\": [\n    \"Could you recommend 2 or 3 key academic papers on neural password meters that I should cite in my new related work section?\",\n    \"How deeply should I discuss the dual-use risks of my password estimation tool in the reflection subsection?\"\n  ]\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 10.931,
+  "input_tokens": 798,
+  "output_tokens": 273
+}

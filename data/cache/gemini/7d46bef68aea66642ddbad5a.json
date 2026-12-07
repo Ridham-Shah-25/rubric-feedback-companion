@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"priorities\": [\n    {\n      \"issue\": \"Your feature choices lack justification from existing academic literature on phishing detection.\",\n      \"criterion\": \"knowledge\",\n      \"why_it_matters\": \"Connecting your 24 extracted features to prior work demonstrates that your design is grounded in the broader research context rather than chosen at random.\",\n      \"action\": \"Add a dedicated literature review section comparing your 24 URL features to those used in at least three prior phishing detection studies.\"\n    },\n    {\n      \"issue\": \"Your false positive analysis is based on qualitative guesswork instead of a systematic review.\",\n      \"criterion\": \"intellectual\",\n      \"why_it_matters\": \"A quantitative breakdown of the contradictory data provides concrete evidence for why legitimate pages are incorrectly flagged.\",\n      \"action\": \"Run a script to categorise all false positive instances by their specific feature patterns and add a summary table to your results.\"\n    }\n  ],\n  \"questions_for_supervisor\": [\n    \"How many prior studies should I cite to sufficiently justify my 24 extracted features in the literature review?\",\n    \"What specific metrics or categories should I include in the quantitative breakdown of false positives to make the analysis robust?\"\n  ]\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 20.783,
+  "input_tokens": 783,
+  "output_tokens": 271
+}

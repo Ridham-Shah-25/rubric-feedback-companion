@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"priorities\": [\n    {\n      \"issue\": \"Your data collection pipeline for retraining transmits raw user email addresses and full browsing histories to a server, raising serious privacy and security concerns.\",\n      \"criterion\": \"practical\",\n      \"why_it_matters\": \"Addressing this is critical to ensure your system adheres to proper data handling best practices and protects user privacy.\",\n      \"action\": \"Modify your logging mechanism to hash or anonymise user email addresses and stop collecting full browsing histories.\"\n    },\n    {\n      \"issue\": \"You have not engaged with academic literature or prior work to justify your choice of the 24 extracted features for phishing detection.\",\n      \"criterion\": \"knowledge\",\n      \"why_it_matters\": \"Connecting your feature choices to existing research contextualises your work within the broader field of phishing detection.\",\n      \"action\": \"Add a discussion of related literature in your report to explicitly justify your selection of the 24 extracted features against prior approaches.\"\n    }\n  ],\n  \"questions_for_supervisor\": [\n    \"Should I hash user email addresses using SHA-256 for the retraining pipeline, or is a salted hashing approach expected?\",\n    \"Which specific academic papers on URL-based phishing detection do you recommend I cite to justify my 24 extracted features?\"\n  ]\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 10.235,
+  "input_tokens": 888,
+  "output_tokens": 289
+}

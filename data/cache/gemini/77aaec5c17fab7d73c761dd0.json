@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"priorities\": [\n    {\n      \"issue\": \"Your evaluation relies on informal manual testing rather than a rigorous experimental design.\",\n      \"criterion\": \"intellectual\",\n      \"why_it_matters\": \"A structured protocol proves your application works reliably under defined conditions rather than just anecdotal use.\",\n      \"action\": \"Design a structured user testing protocol with specific metrics and documented test cases.\"\n    },\n    {\n      \"issue\": \"Claims about app scalability and security are made without empirical evidence.\",\n      \"criterion\": \"practical\",\n      \"why_it_matters\": \"Backing up performance claims with data proves your architecture can actually handle thousands of users as asserted.\",\n      \"action\": \"Run load-testing tools or provide benchmark data to substantiate your scalability claims.\"\n    },\n    {\n      \"issue\": \"The codebase lacks automated unit and integration tests.\",\n      \"criterion\": \"practical\",\n      \"why_it_matters\": \"Automated tests ensure core logic like your reservation transactions do not break as you make changes.\",\n      \"action\": \"Write automated unit and integration tests for your core reservation logic using a framework like Jest.\"\n    }\n  ],\n  \"questions_for_supervisor\": [\n    \"What specific metrics should I include in my structured user testing protocol?\",\n    \"Which load-testing tool would you recommend for evaluating my Firebase backend concurrency?\",\n    \"How many automated test cases for the reservation logic should I aim to implement before submission?\"\n  ]\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 1.442,
+  "input_tokens": 862,
+  "output_tokens": 327
+}

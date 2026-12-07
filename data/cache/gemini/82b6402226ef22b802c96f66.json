@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"priorities\": [\n    {\n      \"issue\": \"Your conclusion overgeneralises the findings by claiming the agent benefits all graduates based on a tiny and homogenous sample of three friends.\",\n      \"criterion\": \"intellectual\",\n      \"why_it_matters\": \"Addressing this prevents overstating your claims and shows you can critically evaluate the validity of your results.\",\n      \"action\": \"Rewrite the conclusion section to explicitly state that the findings only apply to your small sample group of three friends and cannot be generalised to all graduates.\"\n    },\n    {\n      \"issue\": \"The report overstates the readiness of the tool for the wider student population based on such a small evaluation sample.\",\n      \"criterion\": \"professional\",\n      \"why_it_matters\": \"Demonstrating critical reflection on tool readiness is essential for showing professional competence and academic rigour.\",\n      \"action\": \"Add a dedicated limitations subsection discussing how testing with three friends rather than a representative sample restricts claims about wider release readiness.\"\n    }\n  ],\n  \"questions_for_supervisor\": [\n    \"How deeply should I discuss the sample size limitations in the conclusion versus the evaluation section?\",\n    \"What specific phrasing should I use to tone down the claim about the tool being ready for the wider student population?\"\n  ]\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 3.532,
+  "input_tokens": 783,
+  "output_tokens": 283
+}

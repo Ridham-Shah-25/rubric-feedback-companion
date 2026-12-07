@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"priorities\": [\n    {\n      \"issue\": \"Your review of existing approaches is currently stated as a high-level objective rather than being backed by specific literature or specialist reading.\",\n      \"criterion\": \"knowledge\",\n      \"why_it_matters\": \"Adding specific literature demonstrates thorough specialist reading and grounds your project in the current research landscape.\",\n      \"action\": \"Find at least four academic papers on readmission prediction and write a paragraph in your background section comparing their methods to yours.\"\n    }\n  ],\n  \"questions_for_supervisor\": [\n    \"Which key papers or authors should I focus on when expanding the literature review on readmission prediction?\"\n  ]\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 4.892,
+  "input_tokens": 574,
+  "output_tokens": 151
+}

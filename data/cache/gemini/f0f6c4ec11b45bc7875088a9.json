@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"priorities\": [\n    {\n      \"issue\": \"Your background section lacks engagement with broader academic literature on modern retrieval-augmented generation architectures and language model evaluation metrics.\",\n      \"criterion\": \"knowledge\",\n      \"why_it_matters\": \"Expanding this literature base will ground your technical design in current research and strengthen the theoretical framing of your project.\",\n      \"action\": \"Add a dedicated subsection reviewing recent academic papers on retrieval-augmented generation and modern neural approaches to hallucination reduction.\"\n    }\n  ],\n  \"questions_for_supervisor\": [\n    \"Which specific academic papers on retrieval-augmented generation architectures and evaluation metrics would you recommend I include in my expanded background section?\"\n  ]\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 9.724,
+  "input_tokens": 688,
+  "output_tokens": 155
+}

@@ -1,0 +1,8 @@
+{
+  "text": "{\"priorities\":[{\"issue\":\"Your conclusion overgeneralises your findings by claiming the agent benefits all graduates based on a sample of three friends.\",\"criterion\":\"intellectual\",\"why_it_matters\":\"Fixing this ensures your claims are properly supported by your actual evidence rather than overstating your results.\",\"action\":\"Revise your conclusion section to explicitly state that the findings only apply to the tested demographic and tone down claims about all graduates.\"},{\"issue\":\"The evaluation relies on a very small and homogenous participant pool of three course friends.\",\"criterion\":\"practical\",\"why_it_matters\":\"A broader participant group is needed to demonstrate that your practical implementation works reliably in varied real-world scenarios.\",\"action\":\"Add a dedicated limitations subsection discussing how testing only with three friends restricts the generalisability of your evaluation.\"}],\"questions_for_supervisor\":[\"Should I add a specific subsection in the discussion to detail the threats to validity caused by my small sample size?\",\"How should I rephrase my conclusion to accurately reflect the findings from my three participants without overclaiming?\"]}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 11.055,
+  "input_tokens": 793,
+  "output_tokens": 218
+}

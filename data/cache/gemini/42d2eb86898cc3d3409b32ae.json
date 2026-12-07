@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"priorities\": [\n    {\n      \"issue\": \"Your literature review currently lists findings study by study rather than critically evaluating them.\",\n      \"criterion\": \"intellectual\",\n      \"why_it_matters\": \"Synthesising sources by thematic debates shows a deeper level of critical analysis and understanding of the field.\",\n      \"action\": \"Restructure your literature review by grouping your sources into key thematic debates instead of summarising each paper in isolation.\"\n    },\n    {\n      \"issue\": \"The report lacks details on the specific computational tools and technologies used to build and evaluate your software prototype.\",\n      \"criterion\": \"practical\",\n      \"why_it_matters\": \"Explicitly detailing your technology stack ensures transparency and demonstrates your technical and digital capabilities.\",\n      \"action\": \"Add a dedicated subsection outlining the full software development stack, eye-tracking equipment, and tools used for your implementation and evaluation.\"\n    }\n  ],\n  \"questions_for_supervisor\": [\n    \"Should I structure the thematic debates in my literature review around conflicting findings on notification fatigue or user interface complexity?\",\n    \"Is it sufficient to describe the software stack and eye-tracking setup in a dedicated methodology subsection, or should I also include version control and data processing details?\"\n  ]\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 12.007,
+  "input_tokens": 825,
+  "output_tokens": 277
+}

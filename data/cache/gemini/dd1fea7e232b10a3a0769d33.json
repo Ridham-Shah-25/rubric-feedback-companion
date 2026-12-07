@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"priorities\": [\n    {\n      \"issue\": \"Your literature review lists studies one by one instead of critically evaluating and synthesizing the themes.\",\n      \"criterion\": \"intellectual\",\n      \"why_it_matters\": \"Synthesizing sources shows a deeper critical understanding of the field rather than just summarizing past work.\",\n      \"action\": \"Reorganise your literature review sections around core thematic debates rather than individual authors or studies.\"\n    },\n    {\n      \"issue\": \"Your report does not discuss ethical, legal, or data-protection issues for the human participants in your eye-tracking study.\",\n      \"criterion\": \"professional\",\n      \"why_it_matters\": \"Addressing participant ethics and data protection is a mandatory requirement when conducting user evaluations.\",\n      \"action\": \"Write a dedicated ethics statement covering informed consent, data anonymisation, and how participant data is protected.\"\n    }\n  ],\n  \"questions_for_supervisor\": [\n    \"Should I group my literature review themes around the debate on smart-home notification overload, or is there another key debate I should center it on?\",\n    \"What specific details regarding informed consent and data anonymisation need to be included in my ethics statement for the eye-tracking study?\"\n  ]\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 10.663,
+  "input_tokens": 772,
+  "output_tokens": 275
+}

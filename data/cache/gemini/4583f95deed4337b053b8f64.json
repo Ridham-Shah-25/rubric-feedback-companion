@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"priorities\": [\n    {\n      \"issue\": \"Your literature review summarises previous studies but lacks critical engagement and does not position your project against their limitations.\",\n      \"criterion\": \"knowledge\",\n      \"why_it_matters\": \"Critically appraising prior work and showing how your project addresses its gaps is essential for demonstrating advanced academic analysis.\",\n      \"action\": \"Add a dedicated paragraph to your literature review analysing the limitations of cited studies like Marlow (2021) and explicitly state how your dashboard redesign addresses these specific gaps.\"\n    },\n    {\n      \"issue\": \"Your report does not discuss the ethical, legal, or data-protection issues regarding the human participants in your eye-tracking study.\",\n      \"criterion\": \"professional\",\n      \"why_it_matters\": \"Addressing ethical considerations and participant data protection is a mandatory professional standard when conducting research with human subjects.\",\n      \"action\": \"Write a dedicated ethics statement detailing your processes for informed consent, participant data anonymisation, and secure data handling during the eye-tracking evaluation.\"\n    }\n  ],\n  \"questions_for_supervisor\": [\n    \"Should I structure the critical appraisal in my literature review as a separate subsection at the end, or integrate it directly into each thematic section?\",\n    \"What specific details regarding informed consent and data anonymisation do I need to include in the new ethics statement for the eye-tracking study?\"\n  ]\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 1.649,
+  "input_tokens": 824,
+  "output_tokens": 310
+}

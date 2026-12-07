@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"priorities\": [\n    {\n      \"issue\": \"Your report currently lacks engagement with academic literature and prior research on neural password meters.\",\n      \"criterion\": \"knowledge\",\n      \"why_it_matters\": \"Grounding your approach in existing research strengthens your theoretical framework and justifies your methodological choices.\",\n      \"action\": \"Add a dedicated related work section discussing academic literature on neural password strength meters and prior work using LSTMs for guessing probability.\"\n    }\n  ],\n  \"questions_for_supervisor\": [\n    \"Which key academic papers on neural password meters or LSTM-based guessing models should I prioritize including in my related work section?\"\n  ]\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 3.601,
+  "input_tokens": 626,
+  "output_tokens": 148
+}

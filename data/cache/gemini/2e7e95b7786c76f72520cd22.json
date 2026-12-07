@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"priorities\": [\n    {\n      \"issue\": \"Dropping rows with missing values causes a massive loss of data without checking if it biases your results.\",\n      \"criterion\": \"practical\",\n      \"why_it_matters\": \"Retaining more data gives your model more examples to learn from and proves your findings are not skewed by discarding two-thirds of your dataset.\",\n      \"action\": \"Run a check to see if the missing data is random, and test an imputation method like median or KNN imputation instead of dropping the rows.\"\n    }\n  ],\n  \"questions_for_supervisor\": [\n    \"Should I implement KNN imputation or is median imputation sufficient for handling the missing values in this dataset?\"\n  ]\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 12.786,
+  "input_tokens": 661,
+  "output_tokens": 161
+}

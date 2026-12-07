@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"priorities\": [\n    {\n      \"issue\": \"You need to engage more critically with existing theoretical literature on concept drift rather than just stating practical deployment constraints.\",\n      \"criterion\": \"knowledge\",\n      \"why_it_matters\": \"Connecting your practical observations to academic theory strengthens your subject knowledge and contextualises your dataset limitations.\",\n      \"action\": \"Integrate citations to academic literature discussing concept drift and temporal validation strategies for financial fraud detection.\"\n    },\n    {\n      \"issue\": \"Your report lacks explicit mention of formal ethical codes or wider professional data governance beyond basic data anonymisation.\",\n      \"criterion\": \"professional\",\n      \"why_it_matters\": \"Demonstrating awareness of professional standards and ethical frameworks is essential for a complete professional evaluation of automated decision-making.\",\n      \"action\": \"Explicitly discuss relevant professional codes of conduct or ethical standards related to financial data analysis and automated decision-making.\"\n    }\n  ],\n  \"questions_for_supervisor\": [\n    \"Could you recommend 1 or 2 key papers on concept drift in financial fraud detection that I should cite?\",\n    \"Which professional codes of conduct or data governance frameworks are most appropriate to reference for this banking dataset?\"\n  ]\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 40.439,
+  "input_tokens": 867,
+  "output_tokens": 269
+}

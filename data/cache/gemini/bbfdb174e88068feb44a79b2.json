@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"priorities\": [\n    {\n      \"issue\": \"Your background section lacks engagement with broader academic literature on modern retrieval-augmented generation architectures and evaluation metrics.\",\n      \"criterion\": \"knowledge\",\n      \"why_it_matters\": \"Including recent academic literature shows a comprehensive understanding of current developments in your field beyond foundational chatbots.\",\n      \"action\": \"Expand your background section by reading and integrating recent papers on retrieval-augmented generation and hallucination reduction methods.\"\n    },\n    {\n      \"issue\": \"Your report does not discuss ethical accountability, data protection, or user privacy regarding student data logging.\",\n      \"criterion\": \"professional\",\n      \"why_it_matters\": \"Addressing ethical considerations and data protection is essential for professional competence when deploying systems that handle user data.\",\n      \"action\": \"Add a dedicated subsection discussing ethical considerations, covering student personal data handling, user consent, and data retention policies for question logging.\"\n    }\n  ],\n  \"questions_for_supervisor\": [\n    \"Could you recommend 2 or 3 key papers on modern retrieval-augmented generation architectures that I should include in my background section?\",\n    \"What specific data retention and privacy policies do I need to document in the new ethics subsection regarding our student question logging service?\"\n  ]\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 4.426,
+  "input_tokens": 839,
+  "output_tokens": 278
+}

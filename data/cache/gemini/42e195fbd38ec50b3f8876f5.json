@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"priorities\": [\n    {\n      \"issue\": \"Your report does not include a dedicated ethics statement covering your human participants.\",\n      \"criterion\": \"professional\",\n      \"why_it_matters\": \"Demonstrating how you managed informed consent, data anonymisation, and participant protection is essential for compliance and academic rigor.\",\n      \"action\": \"Add a dedicated ethics section to your report that details how you obtained informed consent and how participant data was protected and anonymised.\"\n    },\n    {\n      \"issue\": \"Your write-up is missing details about the computational tools and technologies used to build and evaluate your prototype.\",\n      \"criterion\": \"practical\",\n      \"why_it_matters\": \"Readers need to understand the technical stack and tools behind your software implementation and eye-tracking evaluation to fully assess your practical skills.\",\n      \"action\": \"Write a specific subsection detailing the software development stack, programming languages, libraries, and hardware tools used to implement the dashboard redesign.\"\n    }\n  ],\n  \"questions_for_supervisor\": [\n    \"Should I include the ethics approval reference number and a copy of the participant consent form in an appendix?\",\n    \"Is there a preferred format or subsection heading for detailing the software stack and computational tools used in the implementation?\"\n  ]\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 24.581,
+  "input_tokens": 860,
+  "output_tokens": 281
+}

@@ -254,21 +254,31 @@ with coach_tab:
                 st.text(text.strip())
         if st.button("Create action plan", type="primary", key=f"coach_{state_key}"):
             with st.spinner("Writing the action plan…"):
-                st.session_state[f"plan_{state_key}"] = run_student_text(
-                    provider, approved_text(sections, RUBRIC), RUBRIC
-                )
+                gen = run_student_text(provider, approved_text(sections, RUBRIC), RUBRIC)
+                used_drafts = False
+                if gen.parsed is None and provider_name == "cached":
+                    # Demo has no live model: fall back to the plan for the unedited drafts.
+                    unedited = [(cid, feedback_body(results[cid].feedback)) for cid, _ in sections]
+                    fallback = run_student_text(provider, approved_text(unedited, RUBRIC), RUBRIC)
+                    if fallback.parsed is not None:
+                        gen, used_drafts = fallback, True
+                st.session_state[f"plan_{state_key}"] = gen
+                st.session_state[f"plan_drafts_{state_key}"] = used_drafts
         gen = st.session_state.get(f"plan_{state_key}")
         if gen is not None:
             if gen.parsed is None:
                 if provider_name == "cached":
-                    st.warning(
-                        "No saved plan matches this feedback. The demo only has plans for feedback "
-                        "accepted **unchanged for all four criteria**; edited feedback needs a live model."
-                    )
+                    st.warning("No saved plan matches this feedback in the demo. Run locally with a live model.")
                 else:
                     st.error(f"The model could not produce a valid plan.\n\n{gen.error}")
             else:
                 plan = gen.parsed
+                if st.session_state.get(f"plan_drafts_{state_key}"):
+                    st.info(
+                        "Demo mode: you edited the feedback, but saved plans only exist for the AI's "
+                        "original drafts, so this plan is based on those. With a live model the plan "
+                        "follows your edits."
+                    )
                 st.subheader("Your priorities")
                 for i, p in enumerate(plan.priorities, 1):
                     with st.container(border=True):

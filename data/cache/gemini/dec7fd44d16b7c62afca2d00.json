@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"priorities\": [\n    {\n      \"issue\": \"Your background section lacks engagement with the broader academic literature on modern retrieval-augmented generation architectures and evaluation metrics for large language models.\",\n      \"criterion\": \"knowledge\",\n      \"why_it_matters\": \"Engaging with recent literature proves you understand the broader academic context and current state-of-the-art beyond your immediate implementation.\",\n      \"action\": \"Add a dedicated subsection reviewing recent academic papers on retrieval-augmented generation and hallucination reduction techniques.\"\n    },\n    {\n      \"issue\": \"Your evaluation and discussion of alternative approaches to student support bots remain somewhat basic.\",\n      \"criterion\": \"intellectual\",\n      \"why_it_matters\": \"A deeper critical comparison demonstrates strong intellectual skills by weighing your chosen method against other valid technical alternatives.\",\n      \"action\": \"Rewrite your comparison section to explicitly evaluate retrieval-augmented generation against fine-tuning and traditional rule-based pipelines.\"\n    }\n  ],\n  \"questions_for_supervisor\": [\n    \"Could you recommend 2 or 3 key academic papers on modern retrieval-augmented generation architectures that I should include in my background section?\",\n    \"How deeply should I compare my retrieval-augmented generation approach against fine-tuning in the discussion section?\"\n  ]\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 1.565,
+  "input_tokens": 843,
+  "output_tokens": 280
+}

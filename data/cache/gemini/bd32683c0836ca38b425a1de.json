@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"priorities\": [\n    {\n      \"issue\": \"You need to integrate citations to academic literature discussing concept drift and temporal validation strategies.\",\n      \"criterion\": \"knowledge\",\n      \"why_it_matters\": \"Engaging critically with existing theoretical literature strengthens your understanding and contextualises your practical deployment constraints.\",\n      \"action\": \"Find and cite at least three academic papers discussing concept drift in financial fraud detection and add a paragraph connecting them to your two-day dataset limitation.\"\n    },\n    {\n      \"issue\": \"Your evaluation lacks a cost-benefit analysis incorporating the relative financial costs of false positives versus false negatives.\",\n      \"criterion\": \"intellectual\",\n      \"why_it_matters\": \"Adding this analysis connects your technical metrics directly to real-world financial decision-making.\",\n      \"action\": \"Calculate the financial impact in your evaluation section by assigning estimated business costs to false positives and false negatives at your chosen threshold.\"\n    }\n  ],\n  \"questions_for_supervisor\": [\n    \"Can you recommend key papers on concept drift in financial fraud that I should cite in my literature review?\",\n    \"What is a standard way to estimate the business cost of false positives versus false negatives for this type of fraud detection?\"\n  ]\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 1.233,
+  "input_tokens": 864,
+  "output_tokens": 274
+}

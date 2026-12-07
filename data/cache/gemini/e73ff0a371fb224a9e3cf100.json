@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"priorities\": [\n    {\n      \"issue\": \"You have not engaged enough with academic literature or prior research regarding neural password meters.\",\n      \"criterion\": \"knowledge\",\n      \"why_it_matters\": \"Grounding your approach in existing research shows a deeper understanding of the field and contextualises your design choices.\",\n      \"action\": \"Write a related work section discussing academic literature on neural password strength meters and prior work using LSTMs for guessing probability.\"\n    },\n    {\n      \"issue\": \"Your analysis of the model's limitations with passphrases lacks deeper exploration or an alternative methodological approach for the dictionary frequency issue.\",\n      \"criterion\": \"intellectual\",\n      \"why_it_matters\": \"Exploring these limitations thoroughly demonstrates critical thinking and shows you understand how to improve the methodology in the future.\",\n      \"action\": \"Add a discussion on alternative model architectures or tokenization strategies that could better handle multi-word passphrases without over-penalizing individual dictionary words.\"\n    }\n  ],\n  \"questions_for_supervisor\": [\n    \"Which key academic papers on neural password meters should I prioritise including in my related work section?\",\n    \"Should I include a brief evaluation of an alternative tokenization strategy in my limitations section to address the passphrase issue?\"\n  ]\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 3.692,
+  "input_tokens": 845,
+  "output_tokens": 285
+}

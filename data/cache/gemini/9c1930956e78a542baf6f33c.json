@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"priorities\": [\n    {\n      \"issue\": \"Your literature review currently summarizes studies one by one instead of critically analyzing them and grouping them by thematic debates.\",\n      \"criterion\": \"intellectual\",\n      \"why_it_matters\": \"Moving beyond a descriptive summary to a critical synthesis is essential to demonstrate higher-level analytical skills.\",\n      \"action\": \"Restructure your literature review to group your sources by common themes or debates rather than listing individual study findings.\"\n    },\n    {\n      \"issue\": \"The review lacks deep critical engagement and does not clearly position your project against the existing literature.\",\n      \"criterion\": \"knowledge\",\n      \"why_it_matters\": \"Explicitly connecting the gaps in past research to your dashboard redesign justifies the need for your project.\",\n      \"action\": \"Add a paragraph after your literature review section that outlines the limitations of the cited studies and states how your redesign directly addresses these gaps.\"\n    }\n  ],\n  \"questions_for_supervisor\": [\n    \"Should I organize the thematic debates in my literature review by user demographics, such as older adults, or by specific UI flaws like icon size?\",\n    \"Is a separate subsection identifying the specific research gap after the literature review sufficient, or should I weave this positioning into each thematic paragraph?\"\n  ]\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 1.76,
+  "input_tokens": 789,
+  "output_tokens": 285
+}

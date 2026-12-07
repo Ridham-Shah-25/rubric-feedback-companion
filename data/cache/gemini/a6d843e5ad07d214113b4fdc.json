@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"priorities\": [\n    {\n      \"issue\": \"Your evaluation relies on a very small and homogenous sample of three course friends without discussing broader evaluation frameworks or statistical significance.\",\n      \"criterion\": \"knowledge\",\n      \"why_it_matters\": \"Expanding your participant pool and grounding your methodology in relevant literature strengthens the validity of your findings.\",\n      \"action\": \"Recruit additional participants outside of your immediate friend group and add a literature section discussing evaluation frameworks for human-AI interaction systems.\"\n    },\n    {\n      \"issue\": \"Your conclusion overgeneralises the findings by claiming the agent would benefit all graduates based on your tiny sample.\",\n      \"criterion\": \"intellectual\",\n      \"why_it_matters\": \"Acknowledging your sample limitations prevents overstating your claims and demonstrates critical academic rigor.\",\n      \"action\": \"Revise your conclusion to explicitly discuss the limitations of using a small, homogenous sample of three friends and how this restricts the generalisability of your results.\"\n    }\n  ],\n  \"questions_for_supervisor\": [\n    \"How many additional evaluation participants should I aim to recruit to make the findings more robust?\",\n    \"Which evaluation frameworks for human-AI interaction systems would be most appropriate to cite in my literature review?\"\n  ]\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 3.986,
+  "input_tokens": 818,
+  "output_tokens": 280
+}

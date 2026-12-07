@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"priorities\": [\n    {\n      \"issue\": \"Your literature review summarises previous studies but lacks critical appraisal and does not clearly position your project against them.\",\n      \"criterion\": \"knowledge\",\n      \"why_it_matters\": \"Demonstrating critical engagement with the literature is essential to show how your project addresses existing gaps.\",\n      \"action\": \"Add a dedicated paragraph to your literature review that critiques the limitations of studies like Marlow (2021) and explicitly explains how your dashboard redesign overcomes those gaps.\"\n    },\n    {\n      \"issue\": \"Your report is missing details about the specific computational tools, technologies, and software stack used to build your prototype.\",\n      \"criterion\": \"practical\",\n      \"why_it_matters\": \"Clear technical documentation is necessary to prove the practical and digital capabilities involved in implementing your software.\",\n      \"action\": \"Write a dedicated section in your implementation chapter that outlines the programming languages, frameworks, and software tools used to build the dashboard.\"\n    }\n  ],\n  \"questions_for_supervisor\": [\n    \"Should I structure the critical appraisal in my literature review study-by-study, or group the critique by specific usability themes?\",\n    \"What level of detail is expected when documenting the software development stack in the practical implementation section?\"\n  ]\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 6.834,
+  "input_tokens": 877,
+  "output_tokens": 287
+}

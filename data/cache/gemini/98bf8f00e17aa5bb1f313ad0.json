@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"priorities\": [\n    {\n      \"issue\": \"Your discussion of dataset limitations lacks engagement with existing theoretical literature on concept drift.\",\n      \"criterion\": \"knowledge\",\n      \"why_it_matters\": \"Connecting your practical constraints to established academic theory demonstrates a deeper, more rigorous understanding of the subject.\",\n      \"action\": \"Add specific academic citations discussing concept drift and temporal validation strategies for financial fraud detection to your limitations section.\"\n    }\n  ],\n  \"questions_for_supervisor\": [\n    \"Could you recommend key papers on concept drift in fraud detection that I should cite in my literature review?\"\n  ]\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 0.856,
+  "input_tokens": 653,
+  "output_tokens": 140
+}

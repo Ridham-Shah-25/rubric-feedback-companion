@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"priorities\": [\n    {\n      \"issue\": \"Your project aim is too broad and lacks a specific, testable focus on how your predictive models will be compared or evaluated.\",\n      \"criterion\": \"intellectual\",\n      \"why_it_matters\": \"A clear, focused research question gives your evaluation a definitive purpose and helps structure your results.\",\n      \"action\": \"Rewrite your project aim in the introduction to state a specific, testable research question regarding readmission prediction performance.\"\n    },\n    {\n      \"issue\": \"You removed a large amount of data by dropping all rows with missing values without investigating the impact of this loss.\",\n      \"criterion\": \"intellectual\",\n      \"why_it_matters\": \"Heavy-handed data removal drastically reduces your dataset size and risks introducing bias into your analysis.\",\n      \"action\": \"Implement a simple imputation technique on a copy of your dataset and compare its performance impact against your current complete-case analysis.\"\n    }\n  ],\n  \"questions_for_supervisor\": [\n    \"How narrow should I make my research question regarding readmission prediction performance to best fit the scope of the project?\",\n    \"Should I test multiple imputation strategies or stick to a single standard method to compare against my current row-removal approach?\"\n  ]\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 10.267,
+  "input_tokens": 735,
+  "output_tokens": 282
+}

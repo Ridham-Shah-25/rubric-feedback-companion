@@ -64,3 +64,25 @@ def test_coach_shows_the_feedback_it_uses(app):
     assert any("1 criterion." in c.value for c in app.caption)
     assert any(e.label == "Feedback this plan is based on" for e in app.expander)
     assert any("Improvements:" in t.value for t in app.text)
+
+
+@pytest.mark.skipif(not CACHE.exists() or not any(CACHE.glob("*.json")), reason="no cached responses")
+def test_coach_works_with_one_criterion_accepted(app):
+    key = "01:cached"
+    app.button(key=f"draft_{key}").click().run()
+    app.checkbox(key=f"accept_{key}_knowledge").check().run()
+    app.button(key=f"coach_{key}").click().run()
+    assert "Your priorities" in [s.value for s in app.subheader]
+    assert not app.warning
+
+
+@pytest.mark.skipif(not CACHE.exists() or not any(CACHE.glob("*.json")), reason="no cached responses")
+def test_coach_falls_back_to_drafts_when_edited_in_demo(app):
+    key = "01:cached"
+    app.button(key=f"draft_{key}").click().run()
+    box = app.text_area(key=f"text_{key}_knowledge")
+    box.set_value(box.value + "\n- Marker's own extra note.")
+    app.checkbox(key=f"accept_{key}_knowledge").check().run()
+    app.button(key=f"coach_{key}").click().run()
+    assert "Your priorities" in [s.value for s in app.subheader]
+    assert any("original drafts" in i.value for i in app.info)

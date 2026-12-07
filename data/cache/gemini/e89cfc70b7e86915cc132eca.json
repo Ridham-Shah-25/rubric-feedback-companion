@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"priorities\": [\n    {\n      \"issue\": \"Your evaluation relies on a very small and non-representative sample of only three participants who are all friends from your course.\",\n      \"criterion\": \"practical\",\n      \"why_it_matters\": \"Testing only with friends prevents you from showing that the tool works reliably in broader, real-world contexts.\",\n      \"action\": \"Recruit a larger and more diverse group of participants outside your immediate peer circle to test the email agent.\"\n    },\n    {\n      \"issue\": \"Your conclusion overstates how ready your tool is for release based on this limited testing.\",\n      \"criterion\": \"professional\",\n      \"why_it_matters\": \"Failing to critically reflect on your sample size undermines the credibility of your final claims.\",\n      \"action\": \"Rewrite your conclusion to explicitly discuss the limitations of a three-person evaluation and tone down claims of readiness.\"\n    }\n  ],\n  \"questions_for_supervisor\": [\n    \"How can I best frame the limitations caused by having only three participants in my evaluation section?\",\n    \"Should I include specific recommendations for future testing with a larger student cohort in my conclusion?\"\n  ]\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 10.125,
+  "input_tokens": 723,
+  "output_tokens": 262
+}

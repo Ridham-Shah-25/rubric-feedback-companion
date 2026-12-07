@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"priorities\": [\n    {\n      \"issue\": \"Your report lacks an explicit discussion of formal ethical codes and wider professional data governance.\",\n      \"criterion\": \"professional\",\n      \"why_it_matters\": \"Addressing formal standards demonstrates a comprehensive grasp of professional responsibility beyond just basic data anonymisation.\",\n      \"action\": \"Add a dedicated subsection referencing relevant financial data analysis codes of conduct and automated decision-making ethical standards.\"\n    }\n  ],\n  \"questions_for_supervisor\": [\n    \"Which specific professional codes of conduct or ethical frameworks for financial data analysis and automated decision-making should I reference in my report?\"\n  ]\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 0.984,
+  "input_tokens": 659,
+  "output_tokens": 144
+}

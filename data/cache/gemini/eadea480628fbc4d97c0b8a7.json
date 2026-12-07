@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"priorities\": [\n    {\n      \"issue\": \"Your literature review is too high-level and lacks specific academic references or discussion of existing systems.\",\n      \"criterion\": \"knowledge\",\n      \"why_it_matters\": \"Adding specific literature demonstrates that you have engaged with specialist reading and grounds your project in the current research landscape.\",\n      \"action\": \"Find at least four academic papers or existing systems related to readmission prediction and integrate them into your background section.\"\n    },\n    {\n      \"issue\": \"You dropped a large amount of missing data without critically discussing whether this introduced bias into your dataset.\",\n      \"criterion\": \"professional\",\n      \"why_it_matters\": \"A critical discussion of data cleaning choices shows you understand the methodological limitations and potential biases affecting your results.\",\n      \"action\": \"Add a paragraph to your data preparation section analysing the characteristics of the rows you removed and whether this deletion could bias your final model.\"\n    }\n  ],\n  \"questions_for_supervisor\": [\n    \"Are there specific key papers or baseline systems in readmission prediction that I should definitely include in my literature review?\",\n    \"Should I test an imputation method for the missing values instead of just dropping the rows, or is a critical discussion of the bias sufficient?\"\n  ]\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 12.157,
+  "input_tokens": 771,
+  "output_tokens": 282
+}

@@ -1,0 +1,8 @@
+{
+  "text": "{\"priorities\":[{\"issue\":\"Your literature review summarises previous work but lacks critical engagement and a clear positioning of your project against the cited studies.\",\"criterion\":\"knowledge\",\"why_it_matters\":\"Critical appraisal shows your ability to evaluate existing research rather than just report on it, which is essential for demonstrating advanced subject understanding.\",\"action\":\"Revise your literature review sections to explicitly critique the limitations of cited studies like Marlow (2021) and state how your dashboard redesign addresses those specific gaps.\"}],\"questions_for_supervisor\":[\"Can we discuss how to structure a brief paragraph for each main study in my literature review that weighs its limitations against the goals of my dashboard redesign?\"]}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 4.384,
+  "input_tokens": 643,
+  "output_tokens": 140
+}

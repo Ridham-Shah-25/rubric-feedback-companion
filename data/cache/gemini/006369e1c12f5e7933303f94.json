@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"priorities\": [\n    {\n      \"issue\": \"Your evaluation relies on a very small sample size of three friends, which limits the reliability of your findings.\",\n      \"criterion\": \"knowledge\",\n      \"why_it_matters\": \"Expanding your participant pool strengthens the validity of your performance and time-saving metrics.\",\n      \"action\": \"Recruit additional participants outside of your immediate circle of course friends to test the agent.\"\n    },\n    {\n      \"issue\": \"Your report lacks a discussion of broader evaluation frameworks and statistical significance for human-AI interaction systems.\",\n      \"criterion\": \"knowledge\",\n      \"why_it_matters\": \"Engaging with relevant evaluation literature demonstrates a deeper understanding of evaluation methodology.\",\n      \"action\": \"Add a dedicated literature review section discussing established evaluation frameworks for human-AI interaction.\"\n    }\n  ],\n  \"questions_for_supervisor\": [\n    \"How many additional participants should I aim to recruit to make my evaluation sample size sufficient?\",\n    \"Which evaluation frameworks for human-AI interaction systems would be most appropriate to include in my literature review?\"\n  ]\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 1.162,
+  "input_tokens": 614,
+  "output_tokens": 246
+}

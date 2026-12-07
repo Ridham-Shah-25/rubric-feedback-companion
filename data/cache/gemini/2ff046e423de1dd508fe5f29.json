@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"priorities\": [\n    {\n      \"issue\": \"Your report lacks engagement with academic literature to justify your feature choices for phishing detection.\",\n      \"criterion\": \"knowledge\",\n      \"why_it_matters\": \"Connecting your feature choices to prior research contextualises your work and demonstrates a deeper understanding of the field.\",\n      \"action\": \"Find at least three academic papers on phishing detection and add a literature discussion section that compares your 24 extracted features against their approaches.\"\n    }\n  ],\n  \"questions_for_supervisor\": [\n    \"Could you recommend key papers or review articles on phishing detection that I should cite to justify my 24 extracted features?\"\n  ]\n}",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "latency_s": 4.15,
+  "input_tokens": 605,
+  "output_tokens": 153
+}
