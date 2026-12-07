@@ -158,6 +158,16 @@ python scripts/run_eval.py --report-only                        # rebuild the re
 - **Free-tier models change.** Gemini model versions and availability change, so
   results may not reproduce exactly.
 
+## Next steps
+
+- **Test on real reports.** Consented, anonymised student reports, with experienced
+  markers judging whether the feedback is accurate and useful.
+- **Improve methodology checks.** The model mostly missed methodology flaws; try
+  criterion-specific checklists in the prompt and measure recall again.
+- **Paste-your-own-excerpt mode, locally only.** Run live models on new text behind the
+  same validation and grounding checks. The public demo stays on saved responses, so no
+  student work or API key is exposed.
+
 ## Data
 
 All excerpts, feedback and evaluation data are synthetic. No real student work,
